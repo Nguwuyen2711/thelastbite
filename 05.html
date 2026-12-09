@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)https://the-last-bite-field-story.verdantcart.chatgpt.site/impact -->
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An interactive evaluation of McDonald’s Sweden’s Deal with the Trash campaign.">
+    <title>Deal with the Trash | The Takeaway Journey</title>
+    <style>
+        :root {
+            --cream: #fbf4e4;
+            --ink: #241b17;
+            --red: #a9221d;
+            --dark: #251713;
+            --yellow: #ffc72c;
+            --line: #e6d5ad
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font: 17px/1.55 system-ui, sans-serif
+        }
+
+        h1,
+        h2,
+        h3,
+        p,
+        figure {
+            margin: 0
+        }
+
+        h1,
+        h2,
+        h3 {
+            line-height: 1.02;
+            letter-spacing: -.055em
+        }
+
+        h1 {
+            font-size: clamp(5rem, 12vw, 11rem);
+            max-width: 650px
+        }
+
+        h2 {
+            font-size: clamp(2.5rem, 6vw, 5rem)
+        }
+
+        h3 {
+            font-size: clamp(1.8rem, 3vw, 2.5rem)
+        }
+
+        a {
+            color: inherit
+        }
+
+        button,
+        summary {
+            cursor: pointer;
+            font: inherit
+        }
+
+        button,
+        .cta {
+            border-radius: 999px;
+            border: 1px solid currentColor;
+            color: inherit;
+            padding: .65rem 1rem;
+            background: transparent;
+            font-weight: 750;
+            text-decoration: none;
+            display: inline-block
+        }
+
+        button[aria-pressed=true],
+        .cta {
+            background: var(--yellow);
+            color: #251713;
+            border-color: var(--yellow)
+        }
+
+        :focus-visible {
+            outline: 3px solid #b74e00;
+            outline-offset: 4px
+        }
+
+        .shell {
+            width: min(1120px, calc(100% - 3rem));
+            margin: auto
+        }
+
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            background: var(--cream);
+            border-bottom: 1px solid var(--line)
+        }
+
+        .nav .shell {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 62px;
+            gap: 1rem
+        }
+
+        .nav a {
+            text-decoration: none;
+            font-weight: 750
+        }
+
+        .nav nav {
+            display: flex;
+            gap: 1.2rem;
+            font-size: .9rem
+        }
+
+        .brand {
+            color: var(--red)
+        }
+
+        .hero {
+            color: white;
+            background: linear-gradient(90deg, #1a120eea, #1a120e79 50%, #2517130d), url(hero.webp) center 53%/cover, var(--dark);
+            min-height: min(740px, 82svh);
+            display: grid;
+            align-items: center;
+            padding: 4rem 0
+        }
+
+        .eyebrow {
+            font-size: .82rem;
+            font-weight: 850;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+            color: var(--red);
+            margin-bottom: .75rem
+        }
+
+        .hero .eyebrow,
+        .dark .eyebrow {
+            color: var(--yellow)
+        }
+
+        .hero p:not(.eyebrow) {
+            max-width: 440px;
+            font-size: clamp(1.2rem, 2.6vw, 1.65rem);
+            margin: 1.4rem 0 1.7rem
+        }
+
+        .section {
+            padding: clamp(3.5rem, 8vw, 7rem) 0;
+            scroll-margin-top: 60px
+        }
+
+        .lede {
+            max-width: 700px;
+            margin: 1.1rem 0 1.5rem
+        }
+
+        .framework {
+            overflow: hidden;
+            border-radius: 1.6rem;
+            background: #341d16;
+            color: white;
+            display: grid;
+            grid-template-columns: 1.45fr 1fr
+        }
+
+        .scene {
+            position: relative;
+            min-height: 330px;
+            background: linear-gradient(0deg, #24171355, transparent), var(--frame, url(bin.webp)) center/cover, #704a2a
+        }
+
+        .hot {
+            position: absolute;
+            box-shadow: 0 3px 15px #0008;
+            background: #251713;
+            color: white
+        }
+
+        .hot:nth-child(1) {
+            left: 4%;
+            bottom: 6%
+        }
+
+        .hot:nth-child(2) {
+            left: 32%;
+            bottom: 6%
+        }
+
+        .hot:nth-child(3) {
+            left: 63%;
+            bottom: 6%
+        }
+
+        .reveal {
+            padding: clamp(1.4rem, 4vw, 3rem);
+            align-self: center
+        }
+
+        .reveal p {
+            margin: .85rem 0 1.3rem
+        }
+
+        .reveal .eyebrow {
+            color: var(--yellow)
+        }
+
+        .caption,
+        .source {
+            font-size: .81rem;
+            color: #655443;
+            margin-top: .7rem
+        }
+
+        .impacts {
+            display: grid;
+            gap: 1rem;
+            margin-top: 1.6rem
+        }
+
+        .impact {
+            background: #fffaf0;
+            border: 1px solid var(--line);
+            border-radius: 1.4rem;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: .76fr 1.24fr;
+            scroll-margin-top: 75px
+        }
+
+        .metric {
+            padding: 1.8rem;
+            background: #f6e8c9;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 210px
+        }
+
+        .metric strong {
+            font-size: clamp(2.8rem, 6.5vw, 5rem);
+            letter-spacing: -.07em;
+            line-height: 1;
+            color: var(--red)
+        }
+
+        .metric small {
+            font-size: .9rem;
+            margin-top: .6rem
+        }
+
+        .analysis {
+            padding: clamp(1.25rem, 3vw, 2rem)
+        }
+
+        .analysis h3 {
+            margin-bottom: .8rem
+        }
+
+        .choices {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .45rem;
+            margin: .9rem 0
+        }
+
+        .choices button {
+            font-size: .91rem
+        }
+
+        .answer {
+            border-left: 3px solid #d69408;
+            background: #f8edd5;
+            padding: .65rem .8rem;
+            margin: .65rem 0
+        }
+
+        .answer:empty {
+            display: none
+        }
+
+        .baseline {
+            margin-top: .75rem
+        }
+
+        .dark {
+            background: var(--dark);
+            color: var(--cream)
+        }
+
+        .sdgs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1.5rem
+        }
+
+        details {
+            border: 1px solid #ffffff55;
+            border-radius: 1rem;
+            padding: 1rem 1.2rem
+        }
+
+        summary {
+            font-weight: 800
+        }
+
+        details p {
+            margin-top: .7rem
+        }
+
+        .quote {
+            font: clamp(1.55rem, 3.7vw, 2.75rem)/1.19 Georgia, serif;
+            max-width: 900px;
+            margin: 1.1rem 0
+        }
+
+        .references {
+            border-top: 1px solid var(--line);
+            padding: 2rem 0 3rem;
+            font-size: .91rem
+        }
+
+        .references h2 {
+            font-size: 1.55rem
+        }
+
+        .references li {
+            margin: .4rem 0
+        }
+
+        .skip {
+            position: absolute;
+            left: -1000px
+        }
+
+        .skip:focus {
+            left: 1rem;
+            top: 1rem;
+            z-index: 9;
+            background: white;
+            padding: 1rem
+        }
+
+        .route {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            min-height: 54px;
+            background: #efe1bf;
+            border-radius: 12px;
+            padding: .5rem 1rem;
+            margin: .6rem 0;
+            gap: 1rem;
+            font-size: .85rem;
+            font-weight: 750
+        }
+
+        .route[hidden] {
+            display: none
+        }
+
+        .wrapper {
+            position: absolute;
+            left: 14%;
+            top: 20%;
+            width: 28px;
+            height: 23px;
+            background: linear-gradient(125deg, #ffce36 60%, #a9221d 61%);
+            clip-path: polygon(0 15%, 84% 0, 100% 72%, 19% 100%);
+            transition: left .45s
+        }
+
+        .route[data-route=routine] .wrapper {
+            left: 12%;
+            top: 10%
+        }
+
+        .route[data-route=litter] .wrapper {
+            left: 72%;
+            top: 10%
+        }
+
+        .route-bin,
+        .route-street {
+            padding-top: 1rem
+        }
+
+        .print-only {
+            display: none
+        }
+
+        @media(max-width:690px) {
+            .shell {
+                width: calc(100% - 2rem)
+            }
+
+            .nav nav {
+                gap: .6rem;
+                font-size: .79rem
+            }
+
+            .hero {
+                min-height: 600px;
+                background-position: 57% center
+            }
+
+            h1 {
+                font-size: clamp(4.45rem, 15vw, 6.4rem)
+            }
+
+            .framework,
+            .impact,
+            .sdgs {
+                grid-template-columns: 1fr
+            }
+
+            .scene {
+                min-height: 285px
+            }
+
+            .metric {
+                min-height: 155px
+            }
+
+            .section {
+                scroll-margin-top: 55px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            html {
+                scroll-behavior: auto
+            }
+
+            .wrapper {
+                transition: none
+            }
+        }
+
+        @media print {
+
+            .nav,
+            .cta,
+            .choices,
+            .hot,
+            .answer,
+            .scene,
+            .route {
+                display: none
+            }
+
+            .section,
+            .hero {
+                padding: 1rem 0;
+                min-height: 0
+            }
+
+            .hero,
+            .dark,
+            .framework {
+                color: #222;
+                background: #fff
+            }
+
+            .eyebrow,
+            .hero .eyebrow,
+            .dark .eyebrow,
+            .reveal .eyebrow {
+                color: #a9221d
+            }
+
+            .impact,
+            details {
+                break-inside: avoid
+            }
+
+            h1 {
+                font-size: 58pt
+            }
+
+            h2 {
+                font-size: 30pt
+            }
+
+            .print-only {
+                display: block
+            }
+
+            details:not([open])>p {
+                display: block
+            }
+        }
+
+        .critical .metric {
+            background: #a9221d;
+            color: #fff6dc
+        }
+
+        .critical .metric strong,
+        .critical .metric .eyebrow {
+            color: #ffc72c
+        }
+
+        .chain-stages button+button {
+            position: relative;
+            margin-left: .45rem
+        }
+
+        .chain-stages button+button::before {
+            content: "";
+            position: absolute;
+            right: calc(100% + 2px);
+            width: .7rem;
+            height: 1px;
+            background: #a9221d;
+            top: 50%
+        }
+
+        .matrix {
+            overflow: auto;
+            margin: 1.7rem 0;
+            border: 1px solid #f4dc9d55;
+            border-radius: 1rem
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            min-width: 690px;
+            text-align: left
+        }
+
+        th,
+        td {
+            padding: .8rem 1rem;
+            border-bottom: 1px solid #f4dc9d33;
+            vertical-align: top
+        }
+
+        thead {
+            background: #ffc72c;
+            color: #251713
+        }
+
+        tbody tr:last-child>* {
+            border-bottom: 0
+        }
+
+        td a {
+            color: #ffc72c;
+            font-weight: 750;
+            white-space: nowrap
+        }
+
+        .chain-photo {
+            margin: .9rem 0;
+            border-radius: 1rem;
+            overflow: hidden;
+            position: relative;
+            background: #341d16
+        }
+
+        .chain-photo img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 2.6;
+            object-fit: cover
+        }
+
+        .chain-photo figcaption {
+            padding: .4rem .75rem;
+            color: #fff1d1;
+            font-size: .83rem
+        }
+
+        .dark details {
+            scroll-margin-top: 90px
+        }
+
+        @media print {
+            table {
+                min-width: 0
+            }
+
+            th,
+            td {
+                border-bottom: 1px solid #aaa;
+                padding: .45rem
+            }
+
+            td a {
+                color: #222
+            }
+
+            .matrix {
+                overflow: visible
+            }
+
+            .chain-photo {
+                display: none
+            }
+        }
+
+        .evidence-photo {
+            margin: .8rem 0;
+            overflow: hidden;
+            border-radius: .9rem
+        }
+
+        .evidence-photo img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 2.7;
+            object-fit: cover
+        }
+
+        .metric strong {
+            font-size: clamp(2.5rem, 5.2vw, 4.45rem)
+        }
+
+        .hot {
+            font-size: .88rem
+        }
+
+        .source a {
+            text-decoration: underline
+        }
+
+        @media print {
+            .evidence-photo {
+                display: none
+            }
+        }
+
+        .hero {
+            min-height: auto;
+            background: var(--dark);
+            padding: 0
+        }
+
+        .hero .shell {
+            display: grid;
+            grid-template-columns: .83fr 1.17fr;
+            align-items: center;
+            gap: 2rem;
+            padding: 3.5rem 0
+        }
+
+        .hero h1 {
+            font-size: clamp(4.3rem, 9vw, 8.4rem)
+        }
+
+        .hero-photo,
+        .feature-media {
+            width: 100%;
+            display: block;
+            border-radius: 1rem
+        }
+
+        .hero figure {
+            min-width: 0
+        }
+
+        .hero figcaption {
+            color: #f3ddad
+        }
+
+        .hero p.caption {
+            font-size: .82rem;
+            margin: .5rem 0 0
+        }
+
+        .enlarge {
+            margin-top: .65rem;
+            font-size: .84rem;
+            padding: .35rem .85rem
+        }
+
+        .media-button {
+            padding: 0;
+            border: 0;
+            border-radius: 1rem;
+            display: block;
+            width: 100%;
+            background: transparent
+        }
+
+        .media-button:hover img {
+            outline: 2px solid var(--yellow);
+            outline-offset: 3px
+        }
+
+        .flow {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: .55rem;
+            margin: 1.6rem 0
+        }
+
+        .flow span,
+        .jump a {
+            border-radius: .75rem;
+            padding: .65rem .8rem;
+            font-weight: 750
+        }
+
+        .flow span {
+            background: #f4e5c4
+        }
+
+        .jump {
+            display: flex;
+            gap: .55rem;
+            flex-wrap: wrap
+        }
+
+        .jump a {
+            background: var(--red);
+            color: white;
+            text-decoration: none;
+            font-size: .9rem
+        }
+
+        .impact {
+            display: block;
+            padding: clamp(1.2rem, 4vw, 2.8rem);
+            margin-top: 1.2rem
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(1rem, 4vw, 2.6rem);
+            align-items: start;
+            margin-top: 1.1rem
+        }
+
+        .stat {
+            font-size: clamp(2rem, 4.4vw, 3.9rem);
+            font-weight: 850;
+            letter-spacing: -.065em;
+            line-height: 1.1;
+            color: var(--red);
+            display: block
+        }
+
+        .stat-label {
+            max-width: 28ch;
+            margin: .35rem 0 1rem;
+            font-size: .9rem
+        }
+
+        .impact h3 {
+            font-size: clamp(1.8rem, 4vw, 3rem)
+        }
+
+        .analysis-copy {
+            margin-top: .8rem
+        }
+
+        .control-group {
+            border: 0;
+            padding: 0;
+            margin: 0 0 .7rem;
+            min-width: 0
+        }
+
+        .control-group legend {
+            font-size: .9rem;
+            font-weight: 800
+        }
+
+        .control-group .choices {
+            margin: .35rem 0
+        }
+
+        .verdict {
+            min-height: 5.5em
+        }
+
+        .feature-media {
+            aspect-ratio: 16/9;
+            object-fit: contain;
+            background: #281c14
+        }
+
+        .artwork-media {
+            aspect-ratio: auto
+        }
+
+        .figure-credit {
+            font-size: .79rem;
+            margin: .5rem 0;
+            color: #665447
+        }
+
+        .chain-nav {
+            display: flex;
+            gap: .45rem;
+            flex-wrap: wrap;
+            margin-bottom: .75rem
+        }
+
+        .chain-nav button {
+            font-size: .85rem
+        }
+
+        .lightbox {
+            width: min(1000px, 96vw);
+            max-height: 92vh;
+            background: var(--dark);
+            color: white;
+            border: 1px solid #f2d290;
+            border-radius: 1rem;
+            padding: 1rem
+        }
+
+        .lightbox::backdrop {
+            background: #160f0edc
+        }
+
+        .lightbox img {
+            max-width: 100%;
+            max-height: 74vh;
+            display: block;
+            margin: auto;
+            object-fit: contain
+        }
+
+        .lightbox form {
+            text-align: right;
+            margin-bottom: .6rem
+        }
+
+        .lightbox p {
+            margin-top: .55rem
+        }
+
+        .print-compare {
+            display: none
+        }
+
+        .dark .lede {
+            margin-bottom: .4rem
+        }
+
+        .matrix a:focus-visible {
+            outline-color: #ffc72c
+        }
+
+        .section .eyebrow {
+            margin-bottom: .6rem
+        }
+
+        @media(max-width:700px) {
+
+            .hero .shell,
+            .impact-grid {
+                grid-template-columns: 1fr
+            }
+
+            .hero .shell {
+                padding: 2.4rem 0
+            }
+
+            .flow {
+                grid-template-columns: 1fr
+            }
+
+            .impact .figure-credit {
+                max-width: none
+            }
+        }
+
+        @media print {
+
+            .hero .shell,
+            .impact-grid {
+                display: block
+            }
+
+            .hero figure,
+            .interactive-media,
+            .control-group,
+            .verdict,
+            .jump,
+            .lightbox,
+            .chain-nav {
+                display: none !important
+            }
+
+            .print-compare {
+                display: block;
+                margin: .5rem 0
+            }
+
+            .impact {
+                padding: .7rem;
+                break-inside: avoid
+            }
+
+            .flow {
+                margin: .5rem 0
+            }
+
+            .stat {
+                color: #222
+            }
+        }
+
+        .flow small {
+            display: block;
+            font-size: .7rem;
+            text-transform: uppercase;
+            letter-spacing: .12em;
+            color: var(--red);
+            margin-bottom: .2rem
+        }
+
+        .context {
+            border-left: 4px solid var(--red);
+            background: #f6e8c9;
+            border-radius: 0 .65rem .65rem 0;
+            padding: .7rem .85rem;
+            margin: .9rem 0
+        }
+
+        .context .eyebrow {
+            margin-bottom: .25rem
+        }
+
+        .continue {
+            display: flex;
+            justify-content: flex-end;
+            margin: 1.15rem 0 0;
+            padding-top: .8rem;
+            border-top: 1px solid var(--line)
+        }
+
+        .continue a {
+            color: var(--red);
+            font-weight: 780;
+            text-underline-offset: .2em;
+            font-size: .92rem
+        }
+
+        .impact+.impact {
+            margin-top: 1.6rem
+        }
+
+        .impact-grid figure:focus-within {
+            outline-offset: 4px
+        }
+
+        @media print {
+            .continue {
+                display: none
+            }
+
+            .context {
+                background: white
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="./05_files/story.css">
+    <link rel="stylesheet" href="./05_files/journey.css">
+    <link rel="stylesheet" href="./05_files/edition.css">
+    <script defer="" src="./05_files/edition.js.download"></script>
+    <style>
+        #top .shell>div:first-child {
+            background: #fff8e7;
+            color: #321d19;
+            border-top: 8px solid #ffbc0d;
+            padding: clamp(1.2rem, 4vw, 3rem);
+            border-radius: 8px
+        }
+
+        #top .shell>div:first-child :is(h1, p) {
+            color: #321d19
+        }
+
+        #planet,
+        #people,
+        #prosperity {
+            border-top: 6px solid var(--lens)
+        }
+
+        #planet {
+            --lens: #3d7456
+        }
+
+        #people {
+            --lens: #e3a400
+        }
+
+        #prosperity {
+            --lens: #b62338
+        }
+
+        .answer.verdict {
+            border-left: 5px solid var(--lens);
+            background: #fff5da;
+            color: #33231b
+        }
+
+        .jump a {
+            border-bottom: 4px solid #ffc72c
+        }
+
+        @media screen and (max-width:680px) {
+
+            .matrix table,
+            .matrix tbody,
+            .matrix tr,
+            .matrix td,
+            .matrix th[scope=row] {
+                display: block;
+                min-width: 0;
+                width: auto
+            }
+
+            .matrix thead {
+                position: absolute;
+                width: 1px;
+                height: 1px;
+                clip-path: inset(50%);
+                overflow: hidden
+            }
+
+            .matrix tr {
+                padding: 1rem;
+                border-bottom: 2px solid #ffbc0d
+            }
+
+            .matrix td:before {
+                display: block;
+                font-weight: bold;
+                color: inherit
+            }
+
+            .matrix td:nth-child(2):before {
+                content: "Contribution"
+            }
+
+            .matrix td:nth-child(3):before {
+                content: "Trade-off"
+            }
+
+            .matrix td:nth-child(4):before {
+                content: "Priority evidence"
+            }
+
+            .matrix td:nth-child(5):before {
+                content: "SDG link"
+            }
+        }
+
+        @media print {
+            .matrix {
+                overflow: visible
+            }
+
+            .references,
+            .print-compare,
+            .analysis-copy {
+                display: block !important
+            }
+
+            .impact {
+                break-inside: auto
+            }
+        }
+    </style>
+    <style>
+        .lens-index {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 2rem
+        }
+
+        .lens-index a {
+            background: #fff9eb;
+            color: #351d16;
+            border: 1px solid #dcc7a7;
+            border-radius: 16px;
+            overflow: hidden;
+            text-decoration: none;
+            padding-bottom: 1.2rem
+        }
+
+        .lens-index img {
+            width: 100%;
+            height: clamp(95px, 12vw, 170px);
+            object-fit: cover;
+            display: block
+        }
+
+        .lens-index span,
+        .lens-index strong {
+            display: block;
+            margin: .65rem 1rem 0
+        }
+
+        .lens-index span {
+            font-size: .85rem;
+            font-weight: 700;
+            color: #862430
+        }
+
+        .lens-index strong {
+            font-size: clamp(1rem, 2vw, 1.5rem)
+        }
+
+        .lens-index a:hover,
+        .lens-index a:focus-visible {
+            outline: 3px solid #e5a500
+        }
+
+        .lens-finding {
+            font-size: clamp(1.15rem, 2vw, 1.55rem);
+            font-weight: 650;
+            line-height: 1.3;
+            margin: 1.1rem 0
+        }
+
+        .lens-test,
+        .source-drawer {
+            padding: .9rem 1rem;
+            border: 1px solid #d3b57b;
+            border-radius: 10px
+        }
+
+        .lens-test summary,
+        .source-drawer summary {
+            cursor: pointer;
+            font-weight: bold
+        }
+
+        .lens-test[open] summary {
+            margin-bottom: 1rem
+        }
+
+        .source-drawer {
+            margin: 1rem 0
+        }
+
+        .impact .feature-media {
+            max-height: 390px
+        }
+
+        .impact .analysis-copy {
+            margin-top: 1rem
+        }
+
+        @media(max-width:650px) {
+            .lens-index {
+                grid-template-columns: 1fr
+            }
+
+            .lens-index a {
+                display: grid;
+                grid-template-columns: 6rem 1fr;
+                align-items: center;
+                padding: 0
+            }
+
+            .lens-index img {
+                grid-row: span 2;
+                height: 100%;
+                min-height: 80px
+            }
+
+            .lens-index strong {
+                margin-top: 0;
+                margin-bottom: .55rem
+            }
+        }
+    </style>
+    <script defer src="./chapter-transition.js"></script>
+<script defer src="./button-sound.js"></script><link rel="stylesheet" href="./main-nav.css"><link rel="stylesheet" href="./chapter-nav.css">
+<script defer src="./chapter-nav.js"></script>
+<link rel="stylesheet" href="./05_files/receipt.css">
+</head>
+
+<body class="chapter-sections receipt-page">
+    <div class="rail">
+        <div class="rail-inner"><a class="signature" href="./main.html">Deal with the Trash<span>.</span></a>
+            <div class="stops" role="navigation" aria-label="Chapters"><a href="./main.html">Contents</a><a
+                    href="./01.html"><small>01</small> Brand background</a><a href="./02.html"><small>02</small>
+                    Customer strategy</a><a href="./03.html"><small>03</small> The feed</a><a
+                    href="./04.html"><small>04</small> The map</a><a aria-current="page"
+                    href="./05.html"><small>05</small> The receipt</a><a href="./06.html"><small>06</small> The next
+                    move</a></div><button id="sound" aria-pressed="false">Ambience off</button>
+        </div>
+    </div><a class="skip" href="#main">Skip to
+        content</a>
+    
+<nav class="receipt-nav" aria-label="Chapter 05 sections">
+  <a class="receipt-nav-title" href="#main">05 · The receipt</a>
+  <a href="#framework">Framework</a>
+  <a href="#planet">Planet</a>
+  <a href="#people">People and Prosperity</a>
+  <a href="#sdgs">Integrated Evaluation</a>
+</nav>
+<main id="main">
+        <section id="top" class="hero">
+            <div class="shell">
+                <div>
+                    <p class="eyebrow">Chapter 05 · Campaign impacts</p>
+                    <h1>What the receipt leaves out</h1>
+                    <p>The app can verify where a wrapper went. How do we know whether the deal changed its destination?
+                    </p><a class="cta"
+                        href="#framework">Follow the
+                        wrapper</a>
+                </div>
+                <figure><button class="media-button" type="button" data-zoom="hero-img"
+                        aria-label="Enlarge the campaign film still"><img id="hero-img" class="hero-photo"
+                            src="./05_files/bin.webp"
+                            alt="A takeaway cup held above a street bin in the campaign film"></button>
+                    <figcaption>
+                        <p class="caption">Original campaign film still · McDonald’s Sweden / NORD DDB, <a
+                                href="https://www.oneclub.org/awards/theoneshow/-award/58485/deal-with-the-trash/">The
+                                One Show</a></p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <section id="framework" class="section">
+            <div class="shell">
+            <p class="eyebrow">5.1 · Sustainable marketing framework</p>
+            <h2><b>One offer, three effects.</b></h2>
+            <p class="lede">Follow a carton from the bin to the next purchase. Select a lens or read the three findings
+                in order.</p>
+            <nav class="lens-index" aria-label="Three sustainability lenses"><a
+                    href="#planet"><img
+                        src="./05_files/bin.webp" alt=""><span>Green marketing</span><strong>Where the wrapper
+                        goes</strong></a><a
+                    href="#people"><img
+                        src="./05_files/framework.webp" alt=""><span>Social marketing</span><strong>Who gets
+                        counted</strong></a><a
+                    href="#prosperity"><img
+                        src="./05_files/campaign-max.webp" alt=""><span>Critical marketing</span><strong>What the reward
+                        sells</strong></a></nav>
+                <ol class="flow receipt-evidence" aria-label="Evidence pathway">
+                    <li><small>Reported</small> Campaign results</li>
+                    <li><small>Potential</small> Change in disposal and purchasing</li>
+                    <li><small>Conditional</small> Planet, People and Prosperity outcomes</li>
+                </ol>
+            </div>
+        </section>
+        <section id="impacts" aria-label="Campaign impacts">
+            <div class="receipt-planet">
+            <article id="planet" class="impact">
+                <p class="eyebrow">5.2 · Green marketing</p>
+                <h3>Did the deal prevent litter?</h3>
+                <div class="impact-grid">
+                    <div><strong class="stat">Over 3 tonnes</strong>
+                        <p class="stat-label">Trash reported binned.</p>
+                        <p class="lens-finding">A disposal changes the street only when the wrapper would otherwise have
+                            been left behind.</p>
+                        <details class="lens-test">
+                            <summary>Compare two disposal decisions</summary>
+                            <fieldset class="control-group">
+                                <legend>Illustrative scenario · Without the deal, where would your carton go?</legend>
+                                <div class="choices"><button type="button" data-green="routine" aria-pressed="true">I
+                                        was heading for the bin</button><button type="button" data-green="litter"
+                                        aria-pressed="false">I would have left it behind</button></div>
+                            </fieldset>
+                            <p class="answer verdict" id="green-result" aria-live="polite">One disposal recorded. No
+                                additional street litter prevented in this scenario.</p>
+                        </details>
+                        <div class="print-compare">
+                            <p>Already binning: no additional litter prevented.</p>
+                            <p>Would leave it behind: potential litter avoided if the deal changes the decision.</p>
+                        </div>
+                        <p class="analysis-copy">Even a wrapper kept off the street has already been produced. Recycling
+                            and waste prevention need separate evidence.</p>
+                    </div>
+                    <figure class="interactive-media"><button class="media-button" data-zoom="green-image"
+                            aria-label="Enlarge the selected disposal still"><img id="green-image" class="feature-media"
+                                src="./05_files/bin.webp"
+                                alt="A takeaway cup held above a bin in the campaign film"></button>
+                        <figcaption class="figure-credit">Scenario comparison · campaign case film stills</figcaption>
+                    </figure>
+                </div>
+            </article>
+            </div>
+            <div class="receipt-outcomes shell">
+            <article id="people" class="impact">
+                <p class="eyebrow">5.3 · Social marketing</p>
+                <h3>Who gets counted?</h3>
+                <div class="impact-grid">
+                    <div><strong class="stat">200,000+</strong>
+                        <p class="stat-label">Deals claimed, according to the award entry.</p>
+                        <p class="lens-finding">A customer can keep the street clean without ever appearing in the app’s
+                            claims total.</p>
+                        <details class="lens-test">
+                            <summary>Try the offer with and without app access</summary>
+                            <fieldset class="control-group">
+                                <legend>Illustrative scenario · App access</legend>
+                                <div class="choices"><button type="button" data-app="yes" aria-pressed="true">Has the
+                                        app</button><button type="button" data-app="no" aria-pressed="false">No
+                                        app</button></div>
+                            </fieldset>
+                            <fieldset class="control-group">
+                                <legend>Bin distance</legend>
+                                <div class="choices"><button type="button" data-distance="near"
+                                        aria-pressed="true">Nearby</button><button type="button" data-distance="far"
+                                        aria-pressed="false">Farther away</button></div>
+                            </fieldset>
+                            <p class="answer verdict" id="social-result" aria-live="polite">The customer can verify
+                                disposal for a deal, and the nearby bin keeps the effort low.</p>
+                        </details>
+                        <div class="print-compare">
+                            <p>App access determines reward eligibility. A farther bin increases the effort regardless
+                                of app access.</p>
+                        </div>
+                        <p class="analysis-copy">Check whether disposal improves on harder routes and continues after
+                            the reward ends.</p>
+                    </div>
+                    <figure class="interactive-media">
+                        <button class="media-button" type="button" data-zoom="app-frame" aria-label="Enlarge app verification still">
+                            <img id="app-frame" class="feature-media" src="./05_files/framework.webp"
+                                alt="A phone displays the packaging recognition step in the campaign case film">
+                        </button>
+                        <figcaption class="figure-credit">App verification · campaign case film still</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article id="prosperity" class="impact">
+                <p class="eyebrow">5.4 · Critical marketing</p>
+                <h3>What happened at the next meal?</h3>
+                <div class="impact-grid">
+                    <div><strong class="stat">€2 million</strong>
+                        <p class="stat-label">Reported short-term sales uplift.</p>
+                        <p class="lens-finding">The same sale can shift a meal from a rival or add another meal’s worth
+                            of packaging.</p>
+                        <details class="lens-test">
+                            <summary>Follow the next purchase</summary>
+                            <div class="chain-nav" role="group" aria-label="Harm chain stage"><button type="button"
+                                    data-stage="packaging" aria-pressed="false">Packaging</button><button type="button"
+                                    data-stage="purchase" aria-pressed="true">Purchase</button><button type="button"
+                                    data-stage="disposal" aria-pressed="false">Disposal</button></div>
+                            <fieldset class="control-group" id="purchase-options">
+                                <legend>Would you have bought takeaway anyway?</legend>
+                                <div class="choices"><button type="button" data-purchase="switch"
+                                        aria-pressed="true">Yes, I switched brands</button><button type="button"
+                                        data-purchase="extra" aria-pressed="false">No, this is an extra meal</button>
+                                </div>
+                            </fieldset>
+                            <p class="answer verdict" id="critical-result" aria-live="polite">McDonald’s gains a sale,
+                                while total takeaway orders may stay the same.</p>
+                        </details>
+                        <div class="print-compare">
+                            <p>Brand switching may shift revenue without changing order volume. Extra meals may generate
+                                additional packaging.</p>
+                        </div>
+                        <p class="analysis-copy">Sales uplift leaves two costs unresolved: the discounts paid and the
+                            additional packaging issued.</p>
+                    </div>
+                    <figure class="interactive-media"><button class="media-button" data-zoom="critical-image"
+                            aria-label="Enlarge the selected harm-chain image"><img id="critical-image"
+                                class="feature-media artwork-media" src="./05_files/campaign-max.webp"
+                                alt="Original McDonald’s campaign poster displayed outside a MAX restaurant"></button>
+                        <figcaption class="figure-credit">Original campaign artwork and case film stills</figcaption>
+                    </figure>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section id="sdgs" class="section dark">
+            <div class="shell">
+                <p class="eyebrow">5.5 · Integrated sustainability evaluation</p>
+                <h2>What counts as progress?</h2>
+                <div class="matrix" tabindex="0" role="region" aria-label="Integrated sustainability evaluation">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Dimension</th>
+                                <th scope="col">Contribution</th>
+                                <th scope="col">Trade-off</th>
+                                <th scope="col">Priority evidence</th>
+                                <th scope="col">SDG</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Planet</th>
+                                <td>Disposal at the point of litter risk.</td>
+                                <td>Rewards may pay for existing behavior.</td>
+                                <td>Count wrappers on comparable routes at the same interval after cleaning.</td>
+                                <td><a
+                                        href="#goal11">11.6</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">People</th>
+                                <td>Immediate reward for a public benefit.</td>
+                                <td>Uptake may favor people with easy access.</td>
+                                <td>Test recall and observe disposal on harder routes after rewards end.</td>
+                                <td><a
+                                        href="#goal12">12.8</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Prosperity</th>
+                                <td>Sales give outlets a reason to repeat it.</td>
+                                <td>Extra meals may add packaging.</td>
+                                <td>Track incremental margin and total packs issued.</td>
+                                <td><a
+                                        href="#goal12">12.5</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>The targets describe where the campaign could contribute. Progress requires the evidence in the
+                    fourth column.</p>
+                <div class="sdgs">
+                    <details id="goal11">
+                        <summary>11.6 · Urban waste management</summary>
+                        <p>Proper disposal aligns with the target’s waste-management aims. City-level improvement
+                            remains unmeasured (United Nations, n.d.-a).</p>
+                    </details>
+                    <details id="goal12">
+                        <summary>12.8 and 12.5 · Awareness and waste reduction</summary>
+                        <p>The message aligns with 12.8’s awareness aims. Progress on 12.5 requires evidence of
+                            prevention, reduction, recycling, or reuse (United Nations, n.d.-b).</p>
+                    </details>
+                </div>
+            </div>
+        <div class="shell receipt-personal">
+            <p class="eyebrow">Personal view · Funding decision</p>
+            <h2>Where would I put the next euro?</h2>
+            <p class="quote">I would renew the offer if litter fell on streets where disposal was difficult and
+                packaging issued across pilot outlets stayed flat or declined. If most claims came from customers
+                already beside a bin while litter persisted a street away, I would fund a better-placed bin. A customer
+                who never opens the app can still give us the outcome worth paying for.</p>
+            </div>
+        </section>
+    </main>
+    <dialog class="lightbox" id="media-dialog" aria-label="Enlarged campaign image">
+        <form method="dialog"><button type="submit">Close image</button></form><img id="zoom-photo" alt="">
+        <p>McDonald’s Sweden / NORD DDB · The One Show campaign archive</p>
+    </dialog>
+    <footer class="references">
+        <div class="shell">
+            <details class="source-drawer">
+                <summary>Sources and campaign credits</summary>
+                <p>Framework: Gordon et al. · Reported results and film: The One Club for Creativity · Bin access:
+                    Schultz et al. · Purchase scenarios: author’s analysis informed by Polonsky et al.</p>
+                <ul>
+                    <li>Gordon, R., Carrigan, M., &amp; Hastings, G. (2011). A framework for sustainable marketing.
+                        <em>Marketing Theory, 11</em>(2), 143–163. <a
+                            href="https://doi.org/10.1177/1470593111403218">DOI</a></li>
+                    <li>Håll Sverige Rent. (2025). <a
+                            href="https://hsr.se/sites/default/files/2025-10/Skraprapporten-2025.pdf#page=12"><em>Skräprapporten
+                                2025</em></a>.</li>
+                    <li>Polonsky, M. J., Carlson, L., &amp; Fry, M.-L. (2003). The harm chain: A public policy
+                        development and stakeholder perspective. <em>Marketing Theory, 3</em>(3), 345–364. <a
+                            href="https://doi.org/10.1177/147059310333003">DOI</a></li>
+                    <li>Schultz, P. W., Bator, R. J., Large, L. B., Bruni, C. M., &amp; Tabanico, J. J. (2013).
+                        Littering in context: Personal and environmental predictors of littering behavior.
+                        <em>Environment and Behavior, 45</em>(1), 35–59. <a
+                            href="https://doi.org/10.1177/0013916511412179">DOI</a></li>
+                    <li><a href="https://www.oneclub.org/awards/theoneshow/-award/58485/deal-with-the-trash/">The One
+                            Club for Creativity. (2025). <em>Deal with the Trash.</em></a></li>
+                    <li><a href="https://sdgs.un.org/goals/goal11">United Nations. (n.d.-a). <em>Goal 11.</em></a></li>
+                    <li><a href="https://sdgs.un.org/goals/goal12">United Nations. (n.d.-b). <em>Goal 12.</em></a></li>
+
+                    <li>European Parliament and Council of the European Union. (2008). <a
+                            href="https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng">Directive 2008/98/EC on waste,
+                            Article 4.</a></li>
+                </ul>
+            </details>
+        </div>
+    </footer>
+
+    <script>
+        const byId = id => document.getElementById(id);
+        function select(button, selector) {
+            document.querySelectorAll(selector).forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        }
+        function showImage(id, file, alt) {
+            const image = byId(id);
+            image.src = file;
+            image.alt = alt;
+        }
+
+        const green = {
+            routine: ['One disposal recorded. No additional street litter prevented in this scenario.', './05_files/bin.webp', 'Takeaway cup held above a bin in the campaign film'],
+            litter: ['One disposal recorded. One carton potentially kept off the street in this scenario.', './05_files/street.webp', 'Takeaway bag left on a bench in the campaign film']
+        };
+        document.querySelectorAll('[data-green]').forEach(button => button.onclick = () => {
+            select(button, '[data-green]');
+            const [message, file, alt] = green[button.dataset.green];
+            byId('green-result').textContent = message;
+            showImage('green-image', file, alt);
+        });
+
+        let app = 'yes';
+        let distance = 'near';
+        const social = {
+            'yes-near': 'The customer can verify disposal for a deal, and the nearby bin keeps the effort low.',
+            'yes-far': 'The customer can still claim the deal, but its value must justify a longer walk.',
+            'no-near': 'The customer bins the carton. Passersby share the benefit, but the claims total has no record of this disposal.',
+            'no-far': 'The customer faces a longer walk without access to the app reward. The incentive cannot offset the extra effort.'
+        };
+        document.querySelectorAll('[data-app], [data-distance]').forEach(button => button.onclick = () => {
+            if (button.dataset.app) {
+                app = button.dataset.app;
+                select(button, '[data-app]');
+            } else {
+                distance = button.dataset.distance;
+                select(button, '[data-distance]');
+            }
+            byId('social-result').textContent = social[app + '-' + distance];
+        });
+
+        const stages = {
+            packaging: ['The offer begins after consumption. Count the packaging issued upstream to test whether the campaign adds to the waste stream.', './Brand Background · Chapter 01_files/packaging.webp', 'Close-up of branded takeaway packaging from the campaign film'],
+            disposal: ['Potential litter prevention benefits people who use the street. Collection services still handle the discarded material.', './05_files/bin.webp', 'Takeaway cup held above a bin in the campaign film']
+        };
+        const purchases = {
+            switch: ['McDonald’s gains a sale, while total takeaway orders may stay the same.', './05_files/campaign-max.webp', 'Original McDonald’s campaign poster outside a MAX restaurant'],
+            extra: ['An additional meal may create another set of single-use packaging even if the first wrapper reached a bin.', './Deal with the Trash _ The Takeaway Journey_files/critical.webp', 'Original campaign case film still showing an outdoor advertisement for the offer']
+        };
+        let purchase = 'switch';
+        function renderCritical(stage) {
+            const [message, file, alt] = stage === 'purchase' ? purchases[purchase] : stages[stage];
+            byId('purchase-options').hidden = stage !== 'purchase';
+            byId('critical-result').textContent = message;
+            showImage('critical-image', file, alt);
+        }
+        document.querySelectorAll('[data-stage]').forEach(button => button.onclick = () => {
+            select(button, '[data-stage]');
+            renderCritical(button.dataset.stage);
+        });
+        document.querySelectorAll('[data-purchase]').forEach(button => button.onclick = () => {
+            select(button, '[data-purchase]');
+            purchase = button.dataset.purchase;
+            renderCritical('purchase');
+        });
+
+        const dialog = byId('media-dialog');
+        document.querySelectorAll('[data-zoom]').forEach(button => button.onclick = () => {
+            const source = byId(button.dataset.zoom);
+            showImage('zoom-photo', source.currentSrc || source.src, source.alt);
+            dialog.showModal();
+        });
+        document.querySelectorAll('.matrix a').forEach(link => link.onclick = () => {
+            document.querySelector(link.hash).open = true;
+        });
+        window.addEventListener('beforeprint', () => {
+            document.querySelectorAll('details').forEach(item => {
+                item.dataset.wasOpen = String(item.open);
+                item.open = true;
+            });
+        });
+        window.addEventListener('afterprint', () => {
+            document.querySelectorAll('details').forEach(item => { item.open = item.dataset.wasOpen === 'true'; });
+        });
+    </script>
+    <div class="closing"><img src="./05_files/street.webp" alt="Takeaway packaging on a bench, campaign still">
+        <div>
+            <h3>Back on your street</h3>
+            <p id="memory">Think back to the wrapper after lunch. Would the reward change where it ends up?</p><button
+                data-final="yes">The deal changes my choice</button> <button data-final="no">I would do the
+                same</button>
+            <p aria-live="polite" id="closing-answer"></p>
+        </div>
+    </div>
+    <div class="handoff">
+        <div><small>Next chapter</small>
+            <h2>Where should the next euro go?</h2>
+        </div><a class="turn" href="./06.html">Make the funding decision</a>
+    </div>
+    <script
+        type="module">import { mountAutoSiteWidget } from "/_sites/dispatch-assets/sites-widget.js"; mountAutoSiteWidget({ "kind": "auto", "toolbarOrigin": null, "viewerRemixEnabled": false, "invitationBanner": true, "mobileEnabled": false, "environment": "production", "chatgptOrigin": "https://chatgpt.com", "locale": "en-US", "accountId": "personal", "projectId": "appgprj_6b17ceb3a90c8191b82429fe86000f63", "projectTitle": "The Last Bite · Deal with the Trash" });</script>
+</body>
+
+</html>

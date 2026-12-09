@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)https://the-last-bite-field-story.verdantcart.chatgpt.site/next -->
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Next Move · Deal with the Trash</title>
+  <link rel="stylesheet" href="./06_files/edition.css">
+  <script defer="" src="./06_files/edition.js.download"></script>
+  <style>
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      font: 1.04rem/1.55 Arial, Helvetica, sans-serif;
+      color: #30221b
+    }
+
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 2vw 4vw 5rem
+    }
+
+    section {
+      scroll-margin-top: 5rem;
+      margin-bottom: 3.5rem
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin: .6rem 0
+    }
+
+    h1,
+    h2 {
+      line-height: 1.04;
+      letter-spacing: -.045em
+    }
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 5.6rem)
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.3rem)
+    }
+
+    small {
+      font-weight: 750
+    }
+
+    .hero6,
+    .edit {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      align-items: center
+    }
+
+    .hero6>div {
+      background: #fff8e9;
+      padding: 1.4rem;
+      border-top: 7px solid #b32332
+    }
+
+    .hero6 img,
+    .edit img,
+    aside img {
+      width: 100%;
+      object-fit: cover;
+      border-radius: 14px
+    }
+
+    .hero6 img {
+      height: 280px
+    }
+
+    .edit img {
+      aspect-ratio: 16/10
+    }
+
+    .links a,
+    button.compare,
+    aside a {
+      display: inline-block;
+      padding: .65rem 1rem;
+      border-radius: 24px;
+      background: #ffcb31;
+      color: #352416;
+      text-decoration: none;
+      border: 0;
+      font: inherit;
+      font-weight: 700;
+      margin: .3rem .3rem .3rem 0;
+      cursor: pointer
+    }
+
+    a {
+      color: #87222f
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      table-layout: fixed;
+      margin: 1rem 0
+    }
+
+    td,
+    th {
+      text-align: left;
+      vertical-align: top;
+      padding: 1rem;
+      border: 1px solid #d5c5a5;
+      background: #fffaf0
+    }
+
+    th {
+      background: #f2e6cd
+    }
+
+    .lit {
+      box-shadow: inset 0 -4px #b32332;
+      background: #fff0be
+    }
+
+    .rule,
+    details {
+      padding: 1rem;
+      background: #fff0bd;
+      border-radius: 10px;
+      margin: 1rem 0
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 750
+    }
+
+    button[aria-pressed=true] {
+      background: #87222f;
+      color: white
+    }
+
+    aside img {
+      height: 145px
+    }
+
+    blockquote {
+      font: 500 clamp(1.3rem, 3vw, 2rem)/1.4 Arial, Helvetica, sans-serif;
+      margin: 1rem 0
+    }
+
+    .print {
+      display: none
+    }
+
+    @media(max-width:650px) {
+
+      .hero6,
+      .edit {
+        grid-template-columns: 1fr
+      }
+
+      .hero6 img {
+        height: 160px
+      }
+
+      .trial thead {
+        display: none
+      }
+
+      .trial td {
+        display: block
+      }
+
+      .trial td:before {
+        content: attr(data-label);
+        display: block;
+        font-weight: bold
+      }
+
+      .trial table,
+      .trial tbody,
+      .trial tr {
+        display: block
+      }
+    }
+
+    @media print {
+      .print {
+        display: block
+      }
+
+      .compare,
+      .links,
+      .rail {
+        display: none !important
+      }
+
+      details::details-content {
+        display: contents
+      }
+    }
+  </style>
+  <style>
+    .cover6 {
+      padding: clamp(2rem, 7vw, 6rem) 4vw;
+      background: #ffe19a;
+      border-bottom: 8px solid #99263a;
+      margin: 0 0 3rem
+    }
+
+    .quick {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem
+    }
+
+    .quick a,
+    fieldset button {
+      background: #ffe7a3;
+      border: 1px solid #bdaa82;
+      padding: .6rem .85rem;
+      border-radius: 22px;
+      color: #34231b;
+      font: inherit;
+      cursor: pointer
+    }
+
+    .proof {
+      scroll-margin-top: 6rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      padding: 2rem 0;
+      border-bottom: 1px solid #cbbda0
+    }
+
+    .proof h3 {
+      font-size: clamp(1.7rem, 3vw, 2.45rem);
+      line-height: 1.12
+    }
+
+    .proof img {
+      width: 100%;
+      border-radius: 12px
+    }
+
+    .proof fieldset {
+      border: 0;
+      margin: .5rem 0;
+      padding: 0
+    }
+
+    .proof legend {
+      font-weight: 700;
+      margin-bottom: .4rem
+    }
+
+    .proof output {
+      display: block;
+      margin: .5rem 0
+    }
+
+    .proof button[aria-pressed=true] {
+      background: #862435;
+      color: white
+    }
+
+    @media(max-width:720px) {
+      .proof {
+        grid-template-columns: 1fr;
+        gap: .6rem
+      }
+    }
+
+    @media print {
+      fieldset button {
+        display: none
+      }
+
+      .proof {
+        break-inside: avoid
+      }
+    }
+  </style>
+  <style>
+    .cover6 {
+      color: white;
+      background: linear-gradient(90deg, rgba(39, 23, 20, .94), rgba(39, 23, 20, .72) 53%, rgba(39, 23, 20, .23)), url("./06_files/campaign-max.webp") center/cover;
+      border-radius: 0 0 22px 22px
+    }
+
+    .cover6 h1 {
+      color: #ffcf42
+    }
+
+    .cover6 p {
+      max-width: 38rem
+    }
+
+    .budget {
+      display: flex;
+      gap: .6rem
+    }
+
+    .budget button {
+      font: inherit;
+      font-weight: bold;
+      border-radius: 2em;
+      padding: .65em 1em;
+      border: 2px solid #ffce36;
+      cursor: pointer;
+      background: #fff5d8;
+      color: #36251c
+    }
+
+    .budget button[aria-pressed=true] {
+      background: #ffce36;
+      color: #36251c
+    }
+
+    .proof figure {
+      margin: 0
+    }
+
+    .proof figcaption,
+    .proof video+small {
+      font-size: .8rem
+    }
+
+    .proof figure img,
+    .proof video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      border-radius: 12px
+    }
+
+    .proof output:not(:empty),
+    #return-call:not(:empty) {
+      margin: .7rem 0;
+      padding: 1rem;
+      border-left: 5px solid #ffbd15;
+      background: #fff0c8;
+      color: #392519
+    }
+
+    .proof:target {
+      animation: proof-focus .65s ease-out
+    }
+
+    @keyframes proof-focus {
+      from {
+        background: #ffe8a6
+      }
+
+      to {
+        background: transparent
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .proof:target {
+        animation: none
+      }
+    }
+  </style>
+  <script defer src="./chapter-transition.js"></script>
+  <link rel="stylesheet" href="./chapter-nav.css">
+  <script defer src="./chapter-nav.js"></script>
+  <script defer src="./button-sound.js"></script>
+  <link rel="stylesheet" href="./main-nav.css">
+</head>
+
+<body class="chapter-sections">
+  <div class="rail">
+    <div class="rail-inner"><a class="signature" href="./main.html">Deal with the Trash<span>.</span></a>
+      <div class="stops" role="navigation" aria-label="Chapters"><a href="./main.html">Contents</a><a
+          href="./01.html"><small>01</small> Brand background</a><a href="./02.html"><small>02</small> Customer
+          strategy</a><a href="./03.html"><small>03</small> The feed</a><a href="./04.html"><small>04</small> The
+          map</a><a href="./05.html"><small>05</small> The receipt</a><a aria-current="page"
+          href="./06.html"><small>06</small> The next move</a></div><button id="sound" aria-pressed="false">Ambience
+        off</button>
+    </div>
+  </div>
+  <nav class="receipt-nav" aria-label="Chapter 06 sections">
+    <a class="receipt-nav-title" href="#main">06 · The next move</a>
+    <a href="#findings">Key findings</a>
+    <a href="#recommendations">Recommendations</a>
+    <a href="#reflection">Reflection</a>
+  </nav>
+  <main id="main">
+    <header class="cover6"><small>06 · Final remarks</small>
+      <h1>The last crossing.</h1>
+      <p>Would you fund the deal, the sign, or a better-placed bin?</p>
+      <div class="budget" role="group" aria-label="First funding choice"><button data-invest="sign">Fund the
+          sign</button><button data-invest="deal">Fund the deal</button></div>
+      <p id="opening-call" aria-live="polite"></p>
+    </header>
+    <section id="findings"><small>6.1</small>
+      <h2>Key strategic findings</h2>
+      <p>The Swedish case counts deals claimed. Renewing the campaign requires four decisions: which disposal could
+        change, what viewers remember, where customers can act, and whether the next purchase adds packaging.</p>
+      <nav class="quick" aria-label="Explore the recommendations"><a href="#activate">STP · 2 · Activate</a><a
+          href="#amplify">Social · 3 · Amplify</a><a href="#localise">International · 4 · Localise</a><a
+          href="#rebalance">Impact · 5 · Rebalance</a></nav>
+    </section>
+    <section id="recommendations"><small>6.2</small>
+      <h2>Strategic recommendations</h2>
+      <article class="proof" id="activate">
+        <div><small>ACTIVATE · <a href="./02.html">STP · 2</a></small>
+          <h3>Worth the walk?</h3>
+          <p><b>Finding.</b> A routine bin user can claim a reward without changing where the carton goes.</p>
+          <p><b>Intervention.</b> Pilot three matched groups of takeaway routes: usual practice, bin directions, and
+            directions plus a reward. Assign routes randomly.</p>
+          <p><b>Test.</b> Count discarded packs per 100 meters before and during the trial, at matched intervals after
+            cleaning. If signs perform as well as discounts, fund the signs.</p><a
+            href="https://doi.org/10.1177/0013916511412179">Schultz et al. (2013)</a>
+        </div>
+        <div>
+          <figure><img src="./06_files/crossing.webp" alt="Street crossing from the campaign">
+            <figcaption>Street crossing from the campaign</figcaption>
+          </figure>
+          <fieldset>
+            <legend>Which comparison would justify the spend?</legend><button
+              data-note="If marked routes improve while usual-practice routes do not, the sign earns a larger trial. Count at matched intervals after cleaning.">What
+              do signs add?</button> <button
+              data-note="If both signed routes improve equally, the deal buys claims without a detectable extra reduction in litter. Fund the sign.">What
+              does the reward add?</button><output aria-live="polite"></output>
+          </fieldset>
+        </div>
+      </article>
+      <article class="proof" id="amplify">
+        <div><small>AMPLIFY · <a href="./03.html">Social · 3</a></small>
+          <h3>Make the rule memorable</h3>
+          <p><b>Finding.</b> The Walk names the reward early. A viewer who leaves before the ending can miss the
+            disposal rule.</p>
+          <p><b>Intervention.</b> Keep the rival-packaging joke. Compare the original with an edit showing the eligible
+            pack, bin and verification step earlier.</p>
+          <p><b>Test.</b> Give both edits equal exposure. Prefer the edit with stronger unaided next-day recall and
+            stable brand recognition.</p><a href="https://www.youtube.com/watch?v=ug_59Nvd3ug">McDonald’s Sverige
+            (2024)</a>
+        </div>
+        <div><video controls="" playsinline="" preload="metadata" poster="edit-preview.webp"
+            aria-label="Proposed storyboard showing the carton, bin and app verification"
+            src="proposed-edit.mp4"></video><small>Proposed edit · Original silent storyboard · 8 seconds</small>
+          <fieldset>
+            <legend>Reveal the recall test</legend><button
+              data-note="Ask tomorrow, without replay: “Would a MAX carton qualify?” A remembered McFlurry tells us little about eligibility.">Eligibility</button>
+            <button
+              data-note="Ask: “What would you do after finishing the meal?” Listen for both binning and app verification before revealing the answer.">Action</button><output
+              aria-live="polite"></output>
+          </fieldset>
+        </div>
+      </article>
+      <article class="proof" id="localise">
+        <div><small>LOCALISE · <a href="./04.html">International · 4</a></small>
+          <h3>Choose a street before a country</h3>
+          <p><b>Finding.</b> An existing litter patrol makes England feasible for fieldwork. Street conditions determine
+            whether the offer is useful.</p>
+          <p><b>Intervention.</b> Walk candidate routes with customers. Check litter, bin access, packaging recognition
+            and locally understood directions.</p>
+          <p><b>Test.</b> Start where recurring litter and a credible comparison route coincide. Change site if people
+            cannot reach a usable bin.</p><a
+            href="https://www.mcdonalds.com/gb/en-gb/our-plan-for-change/communities.html">McDonald’s UK (n.d.)</a>
+        </div>
+        <div>
+          <figure><img src="./06_files/uk.jpg" alt="London street context for a proposed pilot">
+            <figcaption>London street context for a proposed pilot</figcaption>
+          </figure>
+          <fieldset>
+            <legend>Review a proposed site</legend><button
+              data-note="Fix collection or choose another route before advertising.">Full bin</button> <button
+              data-note="Check recurring litter and identify a comparable route before committing.">Usable
+              bin</button><output aria-live="polite"></output>
+          </fieldset>
+        </div>
+      </article>
+      <article class="proof" id="rebalance">
+        <div><small>REBALANCE · <a href="./05.html">Impact · 5</a></small>
+          <h3>Count the next carton</h3>
+          <p><b>Finding.</b> A voucher can shift a planned meal to McDonald’s or prompt another meal. Both outcomes can
+            increase sales.</p>
+          <p><b>Intervention.</b> Track total single-use packs issued and contribution after reward costs alongside
+            street litter.</p>
+          <p><b>Test.</b> Repeat only where the extra litter reduction justifies its cost. Rework the incentive if
+            packaging growth undermines the gain.</p><a href="https://doi.org/10.1177/1470593111403218">Gordon et al.
+            (2011)</a>
+        </div>
+        <div>
+          <figure><img src="./06_files/campaign-max.webp" alt="Campaign poster outside a MAX restaurant">
+            <figcaption>Campaign poster outside a MAX restaurant</figcaption>
+          </figure>
+          <fieldset>
+            <legend>Trace the next meal</legend><button
+              data-note="A planned purchase moves between sellers. Total orders may stay level.">Switched
+              brands</button> <button data-note="Another purchase may add packaging. Check total packs issued.">Extra
+              meal</button><output aria-live="polite"></output>
+          </fieldset>
+        </div>
+      </article>
+    </section>
+    <section id="reflection"><small>6.3 · Conclusion and learning reflection</small>
+      <h2>Back at the crossing</h2>
+      <p id="return-call" aria-live="polite"></p>
+      <blockquote>I began by asking whether a discount could make someone carry a wrapper a few steps farther. I would
+        now ask what those steps cost, and whether a sign could do the same job. The customer who bins the carton
+        without claiming anything may be the clearest reason to fund the sign.</blockquote><a
+        href="https://the-last-bite-field-story.verdantcart.chatgpt.site/street.html#first-choice">Revisit your first
+        choice</a>
+    </section>
+  </main>
+  <script>document.querySelectorAll('[data-note]').forEach(b => b.onclick = () => { const f = b.closest('fieldset'); f.querySelector('output').textContent = b.dataset.note; f.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }); document.querySelectorAll('[data-invest]').forEach(b => b.onclick = () => { const sign = b.dataset.invest === 'sign'; document.querySelectorAll('[data-invest]').forEach(x => x.setAttribute('aria-pressed', x === b)); document.getElementById('opening-call').textContent = sign ? 'You backed wayfinding. What if the bin is visible and the customer still walks past?' : 'You backed the discount. What if the customer was already heading for the bin?'; document.getElementById('return-call').textContent = sign ? 'You backed the sign. Keep it if directions alone change disposal.' : 'You backed the deal. Keep it only if it prevents additional litter beyond directions alone.'; });</script>
+  <script
+    type="module">import { mountAutoSiteWidget } from "/_sites/dispatch-assets/sites-widget.js"; mountAutoSiteWidget({ "kind": "auto", "toolbarOrigin": null, "viewerRemixEnabled": false, "invitationBanner": true, "mobileEnabled": false, "environment": "production", "chatgptOrigin": "https://chatgpt.com", "locale": "en-US", "accountId": "personal", "projectId": "appgprj_6b17ceb3a90c8191b82429fe86000f63", "projectTitle": "The Last Bite · Deal with the Trash" });</script>
+</body>
+
+</html>

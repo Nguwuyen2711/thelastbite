@@ -1,0 +1,701 @@
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    font: 17px/1.6 "DM Sans", system-ui, sans-serif;
+    background: #fff8e8;
+    color: #26231f
+}
+
+a {
+    color: inherit;
+    text-underline-offset: 3px
+}
+
+figure,
+dl,
+p,
+h1,
+h2,
+h3 {
+    margin: 0
+}
+
+section p {
+    max-width: 72ch
+}
+
+small {
+    font: 700 .8rem/1.4 system-ui;
+    letter-spacing: .1em;
+    text-transform: uppercase
+}
+
+.film-hero {
+    position: relative;
+    min-height: clamp(320px, 52vw, 660px);
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+    padding: 5vw;
+    color: white;
+    background: #342c24
+}
+
+.film-hero img,
+.film-hero:after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    object-fit: cover;
+    object-position: 50% 40%
+}
+
+.film-hero:after {
+    content: '';
+    z-index: -1;
+    background: linear-gradient(75deg, #160f0ee0, transparent 75%)
+}
+
+h1 {
+    font: 600 clamp(65px, 9vw, 145px)/.88 Georgia, serif;
+    letter-spacing: -.055em;
+    margin: .12em 0 .2em
+}
+
+.film-hero i {
+    color: #ffc72c
+}
+
+.credit,
+figcaption {
+    font-size: .85rem;
+    line-height: 1.5;
+    color: #574b40;
+    margin: .6rem 0
+}
+
+.hero-credit {
+    padding: 0 5vw
+}
+
+.ribbon {
+    position: sticky;
+    top: var(--rail-height, 60px);
+    z-index: 8;
+    display: flex;
+    justify-content: center;
+    gap: 3vw;
+    background: #fff8e8f5;
+    border-block: 1px solid #d8cbb6;
+    padding: 10px
+}
+
+.ribbon a {
+    font-size: .92rem;
+    text-decoration: none;
+    white-space: nowrap
+}
+
+.ribbon a[aria-current] {
+    box-shadow: inset 0 -3px #e8ad00
+}
+
+.spread {
+    scroll-margin-top: calc(var(--rail-height, 60px) + 60px);
+    max-width: 1150px;
+    margin: auto;
+    padding: clamp(36px, 6vw, 80px) 4vw;
+    border-bottom: 1px solid #dccfb8
+}
+
+.brand-spread {
+    display: grid;
+    grid-template-columns: .9fr 1.2fr;
+    gap: 4vw;
+    align-items: center
+}
+
+.brand-photo,
+#art,
+.archive img {
+    width: 100%;
+    display: block
+}
+
+.brand-photo {
+    border-radius: 4px
+}
+
+.spread h2,
+.last h2 {
+    font: 500 clamp(34px, 4.2vw, 70px)/1.04 Georgia, serif;
+    letter-spacing: -.047em;
+    margin: .16em 0 .5em
+}
+
+.spread dl,
+.cards,
+.counts,
+aside,
+.last {
+    display: grid;
+    gap: 1rem
+}
+
+.spread dl {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 1.2rem 0
+}
+
+.spread dl div {
+    display: flex;
+    flex-direction: column-reverse;
+    border-top: 2px solid #26231f;
+    padding: .4rem 0
+}
+
+.spread dd {
+    margin: 0;
+    font-size: clamp(21px, 2vw, 33px);
+    font-weight: 750
+}
+
+.spread dt {
+    font-size: .85rem
+}
+
+.counts,
+.cards,
+.last {
+    grid-template-columns: 1fr 1fr
+}
+
+.counts {
+    background: #f3e7cf;
+    padding: 1.4rem 4%;
+    border-radius: 10px
+}
+
+.counts b {
+    display: block;
+    font: 900 clamp(60px, 7vw, 110px)/1 "Archivo Narrow", system-ui;
+    letter-spacing: -.08em
+}
+
+.counts+.credit {
+    margin-bottom: 1.7rem
+}
+
+mark {
+    background: #ffdf70
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1.5rem 0 .5rem;
+    font-size: .96rem
+}
+
+th,
+td {
+    text-align: left;
+    padding: .8rem;
+    border-bottom: 1px solid #cabcaa
+}
+
+thead {
+    background: #efe4ce
+}
+
+tbody th {
+    width: 42%
+}
+
+tbody a {
+    border-left: 5px solid #e8a729;
+    padding-left: .6rem
+}
+
+.screen {
+    margin-top: 1.4rem;
+    aspect-ratio: 16/9;
+    position: relative;
+    background: #211b18
+}
+
+.screen button,
+.screen iframe,
+.screen img {
+    border: 0;
+    width: 100%;
+    height: 100%;
+    display: block
+}
+
+.screen button {
+    position: relative;
+    padding: 0;
+    cursor: pointer
+}
+
+.screen img {
+    object-fit: cover
+}
+
+.screen span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 30px;
+    background: #a61916;
+    color: white;
+    padding: 12px 18px;
+    font-weight: 700
+}
+
+.cards {
+    margin-top: 1.6rem
+}
+
+.cards article,
+aside {
+    padding: clamp(18px, 3vw, 40px);
+    border-radius: 8px
+}
+
+.cards article:first-child {
+    background: #ffc72c
+}
+
+.cards article:last-child {
+    background: #fffdf6;
+    border-left: 4px solid #a61916
+}
+
+.cards h3 {
+    font: 600 clamp(28px, 3.5vw, 52px)/1 Georgia;
+    margin-top: .3em
+}
+
+.cards p {
+    margin-top: .6em
+}
+
+aside {
+    background: white;
+    grid-template-columns: 1fr 4fr;
+    margin-bottom: 1.6rem
+}
+
+aside p {
+    font: 400 clamp(19px, 2vw, 29px)/1.5 Georgia
+}
+
+u {
+    text-decoration-color: #ffc72c;
+    text-decoration-thickness: 4px
+}
+
+.switch button,
+dialog button {
+    background: white;
+    border: 1px solid #6b5743;
+    color: #422d24;
+    cursor: pointer;
+    padding: 9px 16px;
+    border-radius: 24px;
+    font: 600 15px system-ui
+}
+
+.switch button[aria-pressed=true] {
+    background: #ffc72c
+}
+
+.last {
+    background: #26231f;
+    color: white;
+    padding: 5vw;
+    align-items: center
+}
+
+.last h2 {
+    margin-bottom: 0
+}
+
+.last .turn {
+    margin-top: 1rem
+}
+
+.skip-one {
+    position: fixed;
+    left: -100vw;
+    z-index: 90;
+    background: white
+}
+
+.skip-one:focus {
+    left: 1rem
+}
+
+.archive {
+    max-width: 1000px
+}
+
+.archive img {
+    max-width: 400px
+}
+
+dialog {
+    max-width: min(95vw, 1200px);
+    max-height: 92vh
+}
+
+dialog img {
+    display: block;
+    max-width: 100%;
+    max-height: 70vh;
+    margin: .6rem auto
+}
+
+dialog::backdrop {
+    background: #201a16dd
+}
+
+:focus-visible {
+    outline: 3px solid #14749c;
+    outline-offset: 3px
+}
+
+@media(max-width:720px) {
+
+    .brand-spread,
+    .last,
+    aside,
+    .cards {
+        grid-template-columns: 1fr
+    }
+
+    .brand-spread>figure {
+        order: 2
+    }
+
+    .ribbon {
+        gap: 12px
+    }
+
+    .ribbon a {
+        font-size: .78rem
+    }
+
+    .film-hero {
+        min-height: 380px
+    }
+
+    .last {
+        padding: 2rem 5vw
+    }
+}
+
+@media print {
+
+    .ribbon,
+    dialog,
+    .switch,
+    .archive,
+    .rail {
+        display: none
+    }
+
+    .spread {
+        padding: 1rem 0
+    }
+
+    .film-hero {
+        min-height: 180px
+    }
+
+    .screen iframe {
+        display: none
+    }
+
+    .screen {
+        max-width: 350px
+    }
+
+    .screen:before {
+        content: 'Campaign film · The Walk'
+    }
+
+    .credit a:after,
+    figcaption a:after {
+        content: ' (' attr(href) ')';
+        overflow-wrap: anywhere
+    }
+
+    .cards,
+    figure,
+    table {
+        break-inside: avoid
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.film-hero {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    align-items: center;
+    min-height: 0;
+    padding: 0;
+    background: #ffbc0d;
+    color: #27251f
+}
+
+.film-hero:after {
+    display: none
+}
+
+.film-hero>div {
+    grid-column: 1;
+    grid-row: 1;
+    padding: clamp(24px, 4.5vw, 84px)
+}
+
+.film-hero img {
+    position: static;
+    grid-column: 2;
+    grid-row: 1;
+    z-index: auto;
+    object-fit: contain;
+    background: #15120f;
+    aspect-ratio: 1260/660
+}
+
+.film-hero h1,
+.spread h2,
+.last h2,
+.cards h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    letter-spacing: -.055em
+}
+
+.film-hero h1 {
+    font-size: clamp(48px, 6.8vw, 110px);
+    line-height: .94
+}
+
+.film-hero i {
+    font-style: normal;
+    color: inherit
+}
+
+.film-hero small,
+.spread small,
+.last small,
+.counts b,
+.rail,
+.turn,
+aside p,
+.switch button,
+dialog button {
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.counts b {
+    letter-spacing: -.055em
+}
+
+.cards h3 {
+    line-height: 1.03
+}
+
+.hero-credit {
+    text-align: right
+}
+
+@media(max-width:720px) {
+    .film-hero {
+        grid-template-columns: 1fr
+    }
+
+    .film-hero>div {
+        grid-column: 1;
+        grid-row: 1
+    }
+
+    .film-hero img {
+        grid-column: 1;
+        grid-row: 2;
+        height: auto
+    }
+
+    .hero-credit {
+        text-align: left
+    }
+}
+
+/* Chapter one: the campaign's red, yellow and printed-paper palette. */
+.brand-spread>figure {
+    background: #b11920;
+    padding: clamp(10px, 1.4vw, 18px);
+    border-radius: 18px 18px 4px 4px;
+    box-shadow: 5px 5px 0 #ffbc0d
+}
+
+.brand-spread .brand-photo {
+    border-radius: 8px 8px 2px 2px
+}
+
+.brand-spread figcaption {
+    color: white;
+    margin: .6rem 0 0;
+    font-size: .8rem
+}
+
+.brand-spread dl>div {
+    border-top-color: #a51c20
+}
+
+.spread>small,
+.brand-spread>div>small {
+    color: #a41b20
+}
+
+.counts {
+    color: white;
+    background: #ac1821;
+    border-radius: 18px 18px 4px 4px;
+    gap: 0;
+    padding: clamp(20px, 3vw, 40px)
+}
+
+.counts>div+div {
+    border-left: 1px solid #f7bdab;
+    padding-left: 6%
+}
+
+.counts b {
+    color: #ffce42
+}
+
+.ribbon a[aria-current] {
+    color: #9d1520;
+    box-shadow: inset 0 -3px #bd1e27
+}
+
+.spread aside {
+    background: #fff0df;
+    border-left: 5px solid #b41c24
+}
+
+.spread aside small {
+    color: #94151a
+}
+
+.switch button[aria-pressed=true] {
+    background: #a51a20;
+    color: white;
+    border-color: #a51a20
+}
+
+.last {
+    background: #83141a;
+    border-top: 6px solid #ffbc0d
+}
+
+.last .turn {
+    background: #ffbc0d;
+    color: #281e18 !important
+}
+
+.last small {
+    color: #ffdf85
+}
+
+@media print {
+
+    .counts,
+    .last,
+    .brand-spread>figure {
+        background: white;
+        color: #241b17;
+        box-shadow: none
+    }
+
+    .counts b,
+    .brand-spread figcaption,
+    .last small {
+        color: #241b17
+    }
+}
+
+.brand-spread dl {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+.message-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 1.6rem 0;
+    border-radius: 18px;
+    overflow: hidden
+}
+
+.message-pair article {
+    padding: clamp(1.2rem, 3vw, 2.5rem);
+    background: #ffcc36;
+    color: #362018
+}
+
+.message-pair article+article {
+    background: #8a2130;
+    color: #fff8e8;
+    border-inline-start: 3px dashed #ffdf91
+}
+
+.message-pair h3 {
+    font-size: clamp(1.55rem, 3.4vw, 3rem);
+    line-height: 1.07;
+    margin: .8rem 0
+}
+
+.message-pair small,
+.message-pair a {
+    color: inherit
+}
+
+.message-pair a {
+    display: inline-block;
+    margin-top: .6rem;
+    font-weight: 700
+}
+
+@media(max-width:620px) {
+    .message-pair {
+        grid-template-columns: 1fr
+    }
+
+    .message-pair article+article {
+        border-inline-start: 0;
+        border-top: 3px dashed #ffdf91
+    }
+}
