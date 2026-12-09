@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>The Next Move · Deal with the Trash</title>
   <link rel="stylesheet" href="./06_files/edition.css">
-  <script defer="" src="./06_files/edition.js.download"></script>
+  <script defer="" src="./06_files/edition.js"></script>
   <style>
     * {
       box-sizing: border-box
@@ -15,7 +15,7 @@
 
     body {
       font: 1.04rem/1.55 Arial, Helvetica, sans-serif;
-      color: #30221b
+      color: #292929
     }
 
     main {
@@ -63,9 +63,9 @@
     }
 
     .hero6>div {
-      background: #fff8e9;
+      background: #fff8e6;
       padding: 1.4rem;
-      border-top: 7px solid #b32332
+      border-top: 7px solid #a51017
     }
 
     .hero6 img,
@@ -90,8 +90,8 @@
       display: inline-block;
       padding: .65rem 1rem;
       border-radius: 24px;
-      background: #ffcb31;
-      color: #352416;
+      background: #ffc72c;
+      color: #292929;
       text-decoration: none;
       border: 0;
       font: inherit;
@@ -101,7 +101,7 @@
     }
 
     a {
-      color: #87222f
+      color: #a51017
     }
 
     table {
@@ -116,23 +116,23 @@
       text-align: left;
       vertical-align: top;
       padding: 1rem;
-      border: 1px solid #d5c5a5;
-      background: #fffaf0
+      border: 1px solid #d9d9d9;
+      background: #fff8e6
     }
 
     th {
-      background: #f2e6cd
+      background: #fff8e6
     }
 
     .lit {
-      box-shadow: inset 0 -4px #b32332;
-      background: #fff0be
+      box-shadow: inset 0 -4px #a51017;
+      background: #fff8e6
     }
 
     .rule,
     details {
       padding: 1rem;
-      background: #fff0bd;
+      background: #fff8e6;
       border-radius: 10px;
       margin: 1rem 0
     }
@@ -143,7 +143,7 @@
     }
 
     button[aria-pressed=true] {
-      background: #87222f;
+      background: #a51017;
       color: white
     }
 
@@ -211,8 +211,8 @@
   <style>
     .cover6 {
       padding: clamp(2rem, 7vw, 6rem) 4vw;
-      background: #ffe19a;
-      border-bottom: 8px solid #99263a;
+      background: #fff8e6;
+      border-bottom: 8px solid #a51017;
       margin: 0 0 3rem
     }
 
@@ -224,11 +224,11 @@
 
     .quick a,
     fieldset button {
-      background: #ffe7a3;
-      border: 1px solid #bdaa82;
+      background: #fff8e6;
+      border: 1px solid #d9d9d9;
       padding: .6rem .85rem;
       border-radius: 22px;
-      color: #34231b;
+      color: #292929;
       font: inherit;
       cursor: pointer
     }
@@ -239,7 +239,7 @@
       grid-template-columns: 1fr 1fr;
       gap: 2rem;
       padding: 2rem 0;
-      border-bottom: 1px solid #cbbda0
+      border-bottom: 1px solid #d9d9d9
     }
 
     .proof h3 {
@@ -269,7 +269,7 @@
     }
 
     .proof button[aria-pressed=true] {
-      background: #862435;
+      background: #a51017;
       color: white
     }
 
@@ -293,12 +293,12 @@
   <style>
     .cover6 {
       color: white;
-      background: linear-gradient(90deg, rgba(39, 23, 20, .94), rgba(39, 23, 20, .72) 53%, rgba(39, 23, 20, .23)), url("./06_files/campaign-max.webp") center/cover;
+      background: linear-gradient(90deg, rgba(39, 23, 20, .94), rgba(39, 23, 20, .72) 53%, rgba(39, 23, 20, .23)), url("./06_files/bin-royal.webp") center 42%/cover;
       border-radius: 0 0 22px 22px
     }
 
     .cover6 h1 {
-      color: #ffcf42
+      color: #ffc72c
     }
 
     .cover6 p {
@@ -315,15 +315,15 @@
       font-weight: bold;
       border-radius: 2em;
       padding: .65em 1em;
-      border: 2px solid #ffce36;
+      border: 2px solid #ffc72c;
       cursor: pointer;
-      background: #fff5d8;
-      color: #36251c
+      background: #fff8e6;
+      color: #292929
     }
 
     .budget button[aria-pressed=true] {
-      background: #ffce36;
-      color: #36251c
+      background: #ffc72c;
+      color: #292929
     }
 
     .proof figure {
@@ -347,9 +347,9 @@
     #return-call:not(:empty) {
       margin: .7rem 0;
       padding: 1rem;
-      border-left: 5px solid #ffbd15;
-      background: #fff0c8;
-      color: #392519
+      border-left: 5px solid #ffc72c;
+      background: #fff8e6;
+      color: #292929
     }
 
     .proof:target {
@@ -358,7 +358,7 @@
 
     @keyframes proof-focus {
       from {
-        background: #ffe8a6
+        background: #fff8e6
       }
 
       to {
@@ -375,23 +375,35 @@
   <script defer src="./chapter-transition.js"></script>
   <link rel="stylesheet" href="./chapter-nav.css">
   <script defer src="./chapter-nav.js"></script>
-  <script defer src="./button-sound.js"></script>
+
   <link rel="stylesheet" href="./main-nav.css">
-</head>
+<style>
+    .findings-card { background: #fff8e6; border: 1px solid #d9d9d9; border-top: 4px solid #a51017; border-radius: 16px; padding: clamp(1rem, 3vw, 2.25rem); }
+    .findings-card > p { font-size: clamp(1.1rem, 2vw, 1.45rem); line-height: 1.5; margin-top: 0; }
+    .findings-card .quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); }
+    .findings-card .quick a { display: block; background: #fff; border-radius: 10px; }
+    .findings-card .quick small { display: block; font-weight: 500; }
+    .proof .recommendation-label { display: block; color: #a51017; font-size: clamp(2.25rem, 5vw, 4.5rem); font-weight: 900; line-height: 1.05; letter-spacing: -.06em; text-transform: uppercase; }
+    .proof .recommendation-copy > p { border-left: 2px solid #ffc72c; padding-left: 1rem; }
+    .proof .recommendation-copy > p b { display: block; color: #a51017; margin-bottom: .3rem; }
+    .proof .decision-panel { align-self: start; background: #fff8e6; border: 1px solid #d9d9d9; border-radius: 16px; padding: clamp(.75rem, 2vw, 1.25rem); }
+    .proof .decision-panel figure { margin: 0; }
+    .proof .decision-panel button[aria-pressed="true"] { background: #a51017; color: #fff; }
+    .proof .decision-panel output:not(:empty) { display: block; margin-top: .75rem; padding: .75rem; border-left: 3px solid #ffc72c; background: #fff8e6; }
+</style>
+<link rel="stylesheet" href="./06_files/prototypes.css">
+<link rel="stylesheet" href="./experience.css"><script defer src="./experience.js"></script></head>
 
 <body class="chapter-sections">
   <div class="rail">
     <div class="rail-inner"><a class="signature" href="./main.html">Deal with the Trash<span>.</span></a>
-      <div class="stops" role="navigation" aria-label="Chapters"><a href="./main.html">Contents</a><a
-          href="./01.html"><small>01</small> Brand background</a><a href="./02.html"><small>02</small> Customer
-          strategy</a><a href="./03.html"><small>03</small> The feed</a><a href="./04.html"><small>04</small> The
-          map</a><a href="./05.html"><small>05</small> The receipt</a><a aria-current="page"
-          href="./06.html"><small>06</small> The next move</a></div><button id="sound" aria-pressed="false">Ambience
-        off</button>
+      <div class="stops" role="navigation" aria-label="Chapters"><a href="./main.html">Preview</a><a
+          href="./01.html"><small>01</small> Brand Background</a><a href="./02.html"><small>02</small> Customer Segmentation</a><a href="./03.html"><small>03</small> Social Media</a><a href="./04.html"><small>04</small> Beyond the Campaign</a><a href="./05.html"><small>05</small> Campaign Evaluation</a><a aria-current="page"
+          href="./06.html"><small>06</small> Recommendation</a><a href="./references.html">References &amp; Appendix</a></div><button id="sound" aria-pressed="false">Sound off</button>
     </div>
   </div>
   <nav class="receipt-nav" aria-label="Chapter 06 sections">
-    <a class="receipt-nav-title" href="#main">06 · The next move</a>
+    <a class="receipt-nav-title" href="#main">06 · Recommendations</a>
     <a href="#findings">Key findings</a>
     <a href="#recommendations">Recommendations</a>
     <a href="#reflection">Reflection</a>
@@ -399,58 +411,57 @@
   <main id="main">
     <header class="cover6"><small>06 · Final remarks</small>
       <h1>The last crossing.</h1>
-      <p>Would you fund the deal, the sign, or a better-placed bin?</p>
+      <p>Would you fund clearer bin directions or an app reward?</p>
       <div class="budget" role="group" aria-label="First funding choice"><button data-invest="sign">Fund the
           sign</button><button data-invest="deal">Fund the deal</button></div>
       <p id="opening-call" aria-live="polite"></p>
     </header>
     <section id="findings"><small>6.1</small>
       <h2>Key strategic findings</h2>
-      <p>The Swedish case counts deals claimed. Renewing the campaign requires four decisions: which disposal could
-        change, what viewers remember, where customers can act, and whether the next purchase adds packaging.</p>
-      <nav class="quick" aria-label="Explore the recommendations"><a href="#activate">STP · 2 · Activate</a><a
-          href="#amplify">Social · 3 · Amplify</a><a href="#localise">International · 4 · Localise</a><a
-          href="#rebalance">Impact · 5 · Rebalance</a></nav>
+      <div class="findings-card">
+        <p><em>Deal with the Trash</em> gave customers a reason to carry their packaging to a bin. Its next phase should test whether a reward changes disposal among Inconsistent Binners <a class="evidence-ref" href="./02.html#target" aria-label="Target selection and positioning, sections 2.2 to 2.4">2.2–2.4</a>, whether viewers can recall the disposal and verification steps <a class="evidence-ref" href="./03.html#analyse" aria-label="Campaign performance, section 3.4">3.4</a>, whether candidate streets have usable bins and comparable routes <a class="evidence-ref" href="./04.html#implementation" aria-label="Market and pilot decisions, sections 4.1 to 4.4">4.1–4.4</a>, and whether extra purchases add packaging <a class="evidence-ref" href="./05.html#planet" aria-label="Campaign impact, sections 5.2 to 5.5">5.2–5.5</a>.</p>
+        <nav class="quick" aria-label="Explore the recommendations">
+          <a href="#activate"><small>Targeting · 2.2–2.4</small><strong>Activate</strong><span>Test what the reward adds</span></a>
+          <a href="#amplify"><small>Social media · 3.4</small><strong>Amplify</strong><span>Make the rule memorable</span></a>
+          <a href="#localise"><small>International · 4.1–4.4</small><strong>Localize</strong><span>Select a route for the pilot</span></a>
+          <a href="#rebalance"><small>Sustainability · 5.2–5.5</small><strong>Rebalance</strong><span>Measure packaging from extra purchases</span></a>
+        </nav>
+      </div>
     </section>
     <section id="recommendations"><small>6.2</small>
       <h2>Strategic recommendations</h2>
       <article class="proof" id="activate">
-        <div><small>ACTIVATE · <a href="./02.html">STP · 2</a></small>
-          <h3>Worth the walk?</h3>
-          <p><b>Finding.</b> A routine bin user can claim a reward without changing where the carton goes.</p>
-          <p><b>Intervention.</b> Pilot three matched groups of takeaway routes: usual practice, bin directions, and
-            directions plus a reward. Assign routes randomly.</p>
-          <p><b>Test.</b> Count discarded packs per 100 meters before and during the trial, at matched intervals after
-            cleaning. If signs perform as well as discounts, fund the signs.</p><a
+        <div class="recommendation-copy"><small class="recommendation-label">Activate</small><small><a href="./02.html">STP · 2</a></small>
+          <h3>Find out what the reward adds</h3>
+          <p><b>Finding</b>Routine Binners can claim a deal for disposal they would likely carry out anyway. A short detour creates more scope for the offer to change behavior.</p>
+          <p class="method-source">Use the route trial to test the barrier identified in fieldwork (<a href="./references.html#ref-mohr">McKenzie-Mohr, 2000</a>).</p>
+          <p><b>Intervention</b>Group comparable takeaway routes and randomly assign routes within each group to usual practice, clear bin directions, or directions plus an app reward.</p>
+          <p><b>Test</b>Count discarded packs per 100 meters before and during the pilot at matched intervals after cleaning. Fund the reward only if its extra litter reduction justifies the cost. If directions perform similarly within a predefined margin, fund the signs.</p><a
             href="https://doi.org/10.1177/0013916511412179">Schultz et al. (2013)</a>
         </div>
-        <div>
-          <figure><img src="./06_files/crossing.webp" alt="Street crossing from the campaign">
-            <figcaption>Street crossing from the campaign</figcaption>
+        <div class="decision-panel">
+          <figure><img src="./chapter-cards/social-media.webp" alt="Deal with the Trash campaign board showing the disposal and reward process">
+            <figcaption>McDonald’s Sweden / NORD DDB · Deal with the Trash campaign board</figcaption>
           </figure>
           <fieldset>
-            <legend>Which comparison would justify the spend?</legend><button
-              data-note="If marked routes improve while usual-practice routes do not, the sign earns a larger trial. Count at matched intervals after cleaning.">What
-              do signs add?</button> <button
-              data-note="If both signed routes improve equally, the deal buys claims without a detectable extra reduction in litter. Fund the sign.">What
-              does the reward add?</button><output aria-live="polite"></output>
+            <legend>Compare the pilot groups</legend><button type="button" data-note="Usual practice gives the baseline for estimating what changes when directions are added.">Usual practice</button> <button
+              data-note="If marked routes improve while usual-practice routes do not, the sign earns a larger trial. Count at matched intervals after cleaning.">Directions only</button> <button
+              data-note="If both signed routes improve equally, the deal buys claims without a detectable extra reduction in litter. Fund the sign.">Directions + reward</button><output aria-live="polite"></output>
           </fieldset>
         </div>
       </article>
       <article class="proof" id="amplify">
-        <div><small>AMPLIFY · <a href="./03.html">Social · 3</a></small>
-          <h3>Make the rule memorable</h3>
-          <p><b>Finding.</b> The Walk names the reward early. A viewer who leaves before the ending can miss the
-            disposal rule.</p>
-          <p><b>Intervention.</b> Keep the rival-packaging joke. Compare the original with an edit showing the eligible
-            pack, bin and verification step earlier.</p>
-          <p><b>Test.</b> Give both edits equal exposure. Prefer the edit with stronger unaided next-day recall and
-            stable brand recognition.</p><a href="https://www.youtube.com/watch?v=ug_59Nvd3ug">McDonald’s Sverige
+        <div class="recommendation-copy"><small class="recommendation-label">Amplify</small><small><a href="./03.html">Social · 3</a></small>
+          <h3>Make the disposal rule memorable</h3>
+          <p><b>Finding</b><em>The Walk</em> introduces its reward before the closing disposal instruction. Viewers who stop early may remember the deal while missing how to earn it.</p>
+          <p><b>Intervention</b>Keep the rival-packaging joke. Test an edit that shows three steps earlier: identify an eligible pack, bin it, and verify disposal in the app.</p>
+          <p><b>Test</b>Randomly assign comparable viewers to either edit. The next day, ask them to explain the steps unaided and identify eligible packs. Use the revised edit if complete recall improves and brand recognition holds.</p><a href="https://www.youtube.com/watch?v=ug_59Nvd3ug">McDonald’s Sverige
             (2024)</a>
         </div>
-        <div><video controls="" playsinline="" preload="metadata" poster="edit-preview.webp"
+        <div class="decision-panel"><video controls="" playsinline="" preload="metadata" poster="edit-preview.webp"
             aria-label="Proposed storyboard showing the carton, bin and app verification"
             src="proposed-edit.mp4"></video><small>Proposed edit · Original silent storyboard · 8 seconds</small>
+          <p><a href="https://www.youtube.com/watch?v=ug_59Nvd3ug">Watch the original campaign film</a></p>
           <fieldset>
             <legend>Reveal the recall test</legend><button
               data-note="Ask tomorrow, without replay: “Would a MAX carton qualify?” A remembered McFlurry tells us little about eligibility.">Eligibility</button>
@@ -461,19 +472,16 @@
         </div>
       </article>
       <article class="proof" id="localise">
-        <div><small>LOCALISE · <a href="./04.html">International · 4</a></small>
-          <h3>Choose a street before a country</h3>
-          <p><b>Finding.</b> An existing litter patrol makes England feasible for fieldwork. Street conditions determine
-            whether the offer is useful.</p>
-          <p><b>Intervention.</b> Walk candidate routes with customers. Check litter, bin access, packaging recognition
-            and locally understood directions.</p>
-          <p><b>Test.</b> Start where recurring litter and a credible comparison route coincide. Change site if people
-            cannot reach a usable bin.</p><a
+        <div class="recommendation-copy"><small class="recommendation-label">Localize</small><small><a href="./04.html">International · 4</a></small>
+          <h3>Choose the pilot route before funding the offer</h3>
+          <p><b>Finding</b>England’s existing litter patrols make it a practical starting point for fieldwork. A pilot still needs recurring takeaway litter, a usable bin, and a comparable route.</p>
+          <p><b>Intervention</b>Walk candidate routes with customers and local partners. Check whether customers can find the bin, follow the directions, and verify locally eligible packs in the app.</p>
+          <p><b>Test</b>Proceed where litter recurs and customers can reliably reach a usable bin. If bins frequently fill up or are hard to reach, improve collection or choose another route before advertising.</p><a
             href="https://www.mcdonalds.com/gb/en-gb/our-plan-for-change/communities.html">McDonald’s UK (n.d.)</a>
         </div>
-        <div>
-          <figure><img src="./06_files/uk.jpg" alt="London street context for a proposed pilot">
-            <figcaption>London street context for a proposed pilot</figcaption>
+        <div class="decision-panel">
+          <figure><img src="./06_files/german-poster.webp" alt="German McDonald’s anti-litter poster showing a person throwing packaging into a bin">
+            <figcaption>McDonald’s Germany anti-litter poster · Cross-market creative reference</figcaption>
           </figure>
           <fieldset>
             <legend>Review a proposed site</legend><button
@@ -484,24 +492,22 @@
         </div>
       </article>
       <article class="proof" id="rebalance">
-        <div><small>REBALANCE · <a href="./05.html">Impact · 5</a></small>
-          <h3>Count the next carton</h3>
-          <p><b>Finding.</b> A voucher can shift a planned meal to McDonald’s or prompt another meal. Both outcomes can
-            increase sales.</p>
-          <p><b>Intervention.</b> Track total single-use packs issued and contribution after reward costs alongside
-            street litter.</p>
-          <p><b>Test.</b> Repeat only where the extra litter reduction justifies its cost. Rework the incentive if
-            packaging growth undermines the gain.</p><a href="https://doi.org/10.1177/1470593111403218">Gordon et al.
+        <div class="recommendation-copy"><small class="recommendation-label">Rebalance</small><small><a href="./05.html">Impact · 5</a></small>
+          <h3>Account for the packaging from the next purchase</h3>
+          <p><b>Finding</b>A voucher can shift a planned meal to McDonald’s or prompt an extra order. Both can increase sales. An extra order can also add single-use packaging.</p>
+          <p class="method-source">Track extra packaging as a possible consequence of the incentive (<a href="./references.html#ref-zink">Zink &amp; Geyer, 2017</a>).</p>
+          <p><b>Intervention</b>Track discarded packs on the street, single-use packs issued per 100 orders and in total, and contribution after reward and delivery costs.</p>
+          <p><b>Test</b>Expand only if the reward delivers additional litter reduction at an acceptable cost and total packaging stays within a predefined limit. If packaging exceeds that limit, redesign the reward and retest.</p><a href="https://doi.org/10.1177/1470593111403218">Gordon et al.
             (2011)</a>
         </div>
-        <div>
+        <div class="decision-panel">
           <figure><img src="./06_files/campaign-max.webp" alt="Campaign poster outside a MAX restaurant">
             <figcaption>Campaign poster outside a MAX restaurant</figcaption>
           </figure>
           <fieldset>
             <legend>Trace the next meal</legend><button
-              data-note="A planned purchase moves between sellers. Total orders may stay level.">Switched
-              brands</button> <button data-note="Another purchase may add packaging. Check total packs issued.">Extra
+              data-note="A planned purchase shifts between sellers. Check packaging per order before assuming a change in total packaging.">Switched
+              brands</button> <button data-note="An extra purchase can add packaging even if packs per order stay flat. If total packaging exceeds the pilot limit, redesign the reward and retest.">Extra
               meal</button><output aria-live="polite"></output>
           </fieldset>
         </div>
@@ -510,16 +516,14 @@
     <section id="reflection"><small>6.3 · Conclusion and learning reflection</small>
       <h2>Back at the crossing</h2>
       <p id="return-call" aria-live="polite"></p>
-      <blockquote>I began by asking whether a discount could make someone carry a wrapper a few steps farther. I would
-        now ask what those steps cost, and whether a sign could do the same job. The customer who bins the carton
-        without claiming anything may be the clearest reason to fund the sign.</blockquote><a
-        href="https://the-last-bite-field-story.verdantcart.chatgpt.site/street.html#first-choice">Revisit your first
+      <blockquote>I began by asking whether a deal could make someone carry a wrapper a few steps farther. I would now fund the simplest intervention that measurably changes where it ends up. Start with directions, test what the reward adds, and check what the next purchase puts back into circulation.</blockquote><p><a href="./references.html">References &amp; Appendix</a></p><a
+        href="./01.html#first-choice">Revisit your first
         choice</a>
     </section>
   </main>
-  <script>document.querySelectorAll('[data-note]').forEach(b => b.onclick = () => { const f = b.closest('fieldset'); f.querySelector('output').textContent = b.dataset.note; f.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }); document.querySelectorAll('[data-invest]').forEach(b => b.onclick = () => { const sign = b.dataset.invest === 'sign'; document.querySelectorAll('[data-invest]').forEach(x => x.setAttribute('aria-pressed', x === b)); document.getElementById('opening-call').textContent = sign ? 'You backed wayfinding. What if the bin is visible and the customer still walks past?' : 'You backed the discount. What if the customer was already heading for the bin?'; document.getElementById('return-call').textContent = sign ? 'You backed the sign. Keep it if directions alone change disposal.' : 'You backed the deal. Keep it only if it prevents additional litter beyond directions alone.'; });</script>
-  <script
-    type="module">import { mountAutoSiteWidget } from "/_sites/dispatch-assets/sites-widget.js"; mountAutoSiteWidget({ "kind": "auto", "toolbarOrigin": null, "viewerRemixEnabled": false, "invitationBanner": true, "mobileEnabled": false, "environment": "production", "chatgptOrigin": "https://chatgpt.com", "locale": "en-US", "accountId": "personal", "projectId": "appgprj_6b17ceb3a90c8191b82429fe86000f63", "projectTitle": "The Last Bite · Deal with the Trash" });</script>
-</body>
+  <script defer src="./06_files/prototypes.js"></script>
+  <script>document.querySelectorAll('[data-invest]').forEach(b => b.onclick = () => { const sign = b.dataset.invest === 'sign'; document.querySelectorAll('[data-invest]').forEach(x => x.setAttribute('aria-pressed', x === b)); document.getElementById('opening-call').textContent = sign ? 'You backed wayfinding. What if the bin is visible and the customer still walks past?' : 'You backed the discount. What if the customer was already heading for the bin?'; document.getElementById('return-call').textContent = sign ? 'You backed the sign. Keep it if directions alone change disposal.' : 'You backed the deal. Keep it only if it prevents additional litter beyond directions alone.'; });</script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a674ec918f79f900',t:'MTc5NjgyODg5NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a674ec918f79f900',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 
 </html>

@@ -1,0 +1,81 @@
+#findings .findings-card { background: #fff8e6; box-shadow: 0 16px 36px #36251815; }
+#findings .findings-card > p { font-family: Georgia, serif; max-width: 60ch; }
+.findings-card .quick a { transition: transform .2s, box-shadow .2s; }
+.findings-card .quick a:hover, .findings-card .quick a:focus-visible { transform: translateY(-3px); box-shadow: 0 5px 0 #ffc72c; }
+#recommendations .proof { align-items: start; padding-block: clamp(2rem,6vw,5rem); gap: clamp(1.5rem,5vw,4rem); }
+.proof .recommendation-copy > p { position: relative; }
+.proof .recommendation-copy > p::before { content: ''; position: absolute; left: -6px; top: .3em; width: 10px; height: 10px; border-radius: 50%; background: #a51017; }
+.proof .decision-panel { background: #fff8e6; box-shadow: 0 16px 35px #36251820; border-radius: 22px; }
+.proof .decision-panel img { width: 100%; max-height: 320px; object-fit: contain; background: #292929; }
+.proof .decision-panel fieldset { min-inline-size: 0; border: 1px solid #d9d9d9; border-radius: 14px; padding: .85rem; }
+.proof .decision-panel legend { padding-inline: .3rem; }
+.proof .decision-panel fieldset > p { font-size: .875rem; padding-top: .5rem; border-top: 4px solid #ffc72c; }
+.proof .decision-panel fieldset[data-stage="choice"] > p { border-image: linear-gradient(to right,#a51017 50%,#fff8e6 50%) 1; }
+.proof .decision-panel fieldset[data-stage="result"] > p { border-color: #a51017; }
+.prototype-actions { margin-top: .75rem; }
+.prototype-actions button:disabled { opacity: .55; }
+.proof .decision-panel [hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .proof .decision-panel fieldset[data-stage="result"] output { animation: prototype-result .25s ease-out both; }
+  @keyframes prototype-result { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+}
+@media (prefers-reduced-motion: reduce) { .findings-card .quick a { transition: none; } }
+
+#findings .findings-card {
+  background: linear-gradient(145deg, #fff8e6, #fff8e6);
+  border-top-color: #a51017;
+  padding: clamp(1.35rem, 4vw, 3rem);
+}
+#findings .findings-card > p {
+  max-width: 70ch;
+  font-size: clamp(1.25rem, 2.7vw, 2rem);
+  line-height: 1.5;
+}
+#findings .evidence-ref {
+  display: inline-block;
+  padding: 0 .35em;
+  border-radius: .35em;
+  background: #fff8e6;
+  color: #a51017;
+  font: 750 .7em/1.5 system-ui, sans-serif;
+  text-decoration: none;
+  vertical-align: .12em;
+}
+#findings .quick {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .8rem;
+  margin-top: 1.5rem;
+}
+#findings .quick a {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  align-items: start;
+  gap: .35rem;
+  border: 1px solid #d9d9d9;
+  border-top: 4px solid var(--accent);
+  background: var(--fill);
+  padding: 1rem;
+  color: #292929;
+  text-decoration: none;
+}
+#findings .quick small { font-size: .875rem; font-weight: 650; }
+#findings .quick strong { color: var(--accent); font-size: clamp(1.15rem, 2vw, 1.55rem); }
+#findings .quick span { font-size: .95rem; line-height: 1.35; }
+#findings :is(.quick a, .evidence-ref):focus-visible { outline: 2px solid #a51017; outline-offset: 3px; }
+@media (max-width: 900px) { #findings .quick { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 430px) { #findings .quick { grid-template-columns: 1fr; } }
+
+/* Chapter 6 typography and interface colors */
+body, button, input, select, textarea,
+.cover6 h1, #findings h2, #recommendations h2,
+#findings .findings-card > p, .recommendation-copy h3,
+.recommendation-copy .recommendation-label, #reflection h2,
+#reflection blockquote {
+  font-family: Arial, Helvetica, sans-serif;
+}
+#findings .quick a { --accent: #a51017; --fill: #ffffff; border-top-color: #ffc72c; }
+#findings .quick a:hover, #findings .quick a:focus-visible { background: #fff8e6; }
+#findings .evidence-ref { font-family: inherit; background: #ffc72c; color: #292929; }
+#findings .findings-card { background: #fff8e6; }
+.proof .decision-panel { background: #fff8e6; }
+.proof .decision-panel button[aria-pressed="true"] { background: #a51017; color: #fff; }

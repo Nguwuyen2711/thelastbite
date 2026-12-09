@@ -977,11 +977,63 @@
                 background: white
             }
         }
-    </style>
+        #framework mark { background: #ffe39a; color: #261b13; padding: .08em .18em; border-radius: .15em; }
+
+        #framework .framework-reading {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+            gap: clamp(1.25rem, 4vw, 4rem);
+            align-items: start;
+            margin-block: 1.5rem 2rem;
+        }
+        #framework .lens-index { display: grid; grid-template-columns: 1fr; margin: 0; }
+        #framework .lens-index a {
+            display: grid;
+            grid-template-columns: clamp(70px, 10vw, 120px) minmax(0, 1fr);
+            grid-template-rows: auto auto;
+            gap: .25rem .9rem;
+            align-items: start;
+            padding: .7rem;
+        }
+        #framework .lens-index img {
+            display: block;
+            grid-row: 1 / 3;
+            width: 100%;
+            height: 100%;
+            min-height: 70px;
+            object-fit: cover;
+            border-radius: .35rem;
+        }
+        #framework .lens-index span { align-self: end; }
+        #framework .lens-index strong { line-height: 1.35; }
+        #framework .framework-context p { margin: 0 0 1rem; }
+        #framework .framework-context p + p {
+            border-left: 3px solid #a9221d;
+            padding-left: 1rem;
+        }
+        #framework .receipt-evidence li { font-size: 1rem; line-height: 1.5; }
+        #framework .receipt-evidence small { display: block; margin-bottom: .45rem; }
+        #framework .receipt-evidence li:first-child { border-top: 3px solid #a9221d; }
+        #framework .receipt-evidence li:last-child { border-top: 3px dashed #98764c; }
+        @media (max-width: 760px) {
+            #framework .framework-reading { grid-template-columns: 1fr; gap: 1rem; }
+            #framework .framework-context { grid-row: 1; }
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            html { scroll-behavior: smooth; }
+        }
+
+        #framework, #planet, #people, #prosperity, #sdgs, #personal-view { scroll-margin-top: 5rem; }
+        #impacts .receipt-outcomes { display: block; }
+        #impacts .receipt-outcomes article + article { margin-top: 2.5rem; }
+        .evaluation-next { margin-top: 1.25rem; }
+        .evaluation-next a { font-weight: 700; text-underline-offset: .2em; }
+        .receipt-nav a[aria-current="location"] { color: #842323; }
+        </style>
     <link rel="stylesheet" href="./05_files/story.css">
     <link rel="stylesheet" href="./05_files/journey.css">
     <link rel="stylesheet" href="./05_files/edition.css">
-    <script defer="" src="./05_files/edition.js.download"></script>
+    <script defer="" src="./05_files/edition.js"></script>
     <style>
         #top .shell>div:first-child {
             background: #fff8e7;
@@ -1194,30 +1246,31 @@
         }
     </style>
     <script defer src="./chapter-transition.js"></script>
-<script defer src="./button-sound.js"></script><link rel="stylesheet" href="./main-nav.css"><link rel="stylesheet" href="./chapter-nav.css">
+<link rel="stylesheet" href="./main-nav.css"><link rel="stylesheet" href="./chapter-nav.css">
 <script defer src="./chapter-nav.js"></script>
 <link rel="stylesheet" href="./05_files/receipt.css">
-</head>
+<link rel="stylesheet" href="./experience.css"><script defer src="./experience.js"></script></head>
 
 <body class="chapter-sections receipt-page">
     <div class="rail">
         <div class="rail-inner"><a class="signature" href="./main.html">Deal with the Trash<span>.</span></a>
-            <div class="stops" role="navigation" aria-label="Chapters"><a href="./main.html">Contents</a><a
-                    href="./01.html"><small>01</small> Brand background</a><a href="./02.html"><small>02</small>
-                    Customer strategy</a><a href="./03.html"><small>03</small> The feed</a><a
-                    href="./04.html"><small>04</small> The map</a><a aria-current="page"
-                    href="./05.html"><small>05</small> The receipt</a><a href="./06.html"><small>06</small> The next
-                    move</a></div><button id="sound" aria-pressed="false">Ambience off</button>
+            <div class="stops" role="navigation" aria-label="Chapters"><a href="./main.html">Preview</a><a
+                    href="./01.html"><small>01</small> Brand Background</a><a href="./02.html"><small>02</small>
+                    Customer Segmentation</a><a href="./03.html"><small>03</small> Social Media</a><a
+                    href="./04.html"><small>04</small> Beyond the Campaign</a><a aria-current="page"
+                    href="./05.html"><small>05</small> Campaign Evaluation</a><a href="./06.html"><small>06</small> Recommendation</a><a href="./references.html">References &amp; Appendix</a></div><button id="sound" aria-pressed="false">Sound off</button>
         </div>
     </div><a class="skip" href="#main">Skip to
         content</a>
     
 <nav class="receipt-nav" aria-label="Chapter 05 sections">
-  <a class="receipt-nav-title" href="#main">05 · The receipt</a>
+  <a class="receipt-nav-title" href="#main">05 · Campaign Evaluation</a>
   <a href="#framework">Framework</a>
   <a href="#planet">Planet</a>
-  <a href="#people">People and Prosperity</a>
+  <a href="#people">People</a>
+  <a href="#prosperity">Prosperity</a>
   <a href="#sdgs">Integrated Evaluation</a>
+  <a href="#personal-view">Personal View</a>
 </nav>
 <main id="main">
         <section id="top" class="hero">
@@ -1245,33 +1298,34 @@
         <section id="framework" class="section">
             <div class="shell">
             <p class="eyebrow">5.1 · Sustainable marketing framework</p>
-            <h2><b>One offer, three effects.</b></h2>
-            <p class="lede">Follow a carton from the bin to the next purchase. Select a lens or read the three findings
-                in order.</p>
-            <nav class="lens-index" aria-label="Three sustainability lenses"><a
-                    href="#planet"><img
-                        src="./05_files/bin.webp" alt=""><span>Green marketing</span><strong>Where the wrapper
-                        goes</strong></a><a
-                    href="#people"><img
-                        src="./05_files/framework.webp" alt=""><span>Social marketing</span><strong>Who gets
-                        counted</strong></a><a
-                    href="#prosperity"><img
-                        src="./05_files/campaign-max.webp" alt=""><span>Critical marketing</span><strong>What the reward
-                        sells</strong></a></nav>
-                <ol class="flow receipt-evidence" aria-label="Evidence pathway">
-                    <li><small>Reported</small> Campaign results</li>
-                    <li><small>Potential</small> Change in disposal and purchasing</li>
-                    <li><small>Conditional</small> Planet, People and Prosperity outcomes</li>
-                </ol>
+            <h2>Sustainable Marketing Evaluation Framework</h2>
+            <div class="framework-reading">
+            <nav class="lens-index" aria-label="Three sustainability lenses">
+                <a href="#planet"><img src="./05_files/bin.webp" alt=""><span>Green marketing</span><strong>How much packaging would have become street litter without the offer?</strong></a>
+                <a href="#people"><img src="./05_files/framework.webp" alt=""><span>Social marketing</span><strong>Does the reward justify a detour? Who can reach a bin and verify disposal?</strong></a>
+                <a href="#prosperity"><img src="./05_files/campaign-max.webp" alt=""><span>Critical marketing</span><strong>If a deal prompts an extra purchase, how much new packaging does it generate?</strong></a>
+            </nav>
+            <div class="framework-context">
+            <p class="lede"><em>Deal with the Trash</em> rewarded customers for verifying that they had binned eligible takeaway packaging. Gordon et al.’s (2011) framework helps evaluate what the offer changed on the street, who could participate, and what the reward encouraged customers to buy (The One Club for Creativity, 2025).</p>
+            <p>Count total packs issued as well as litter. Research on circular economy rebound provides a reason to test whether any additional purchases offset part of the environmental gain (<a href="./references.html#ref-zink">Zink &amp; Geyer, 2017</a>).</p>
+            <p><strong>Evaluation.</strong> The figures show participation and commercial response. The environmental judgment depends on <mark>how much litter the offer prevented beyond normal disposal behavior</mark> and whether additional purchases generated more packaging.</p>
+            </div>
+            </div>
+            <ol class="flow receipt-evidence" aria-label="Evidence pathway">
+                <li><small>Reported results</small><mark>3 tonnes</mark> of packaging properly disposed of, <mark>200,000+</mark> deals redeemed, and <mark>€2 million</mark> in incremental sales (<a href="https://www.warc.com/en/article/mcdonalds-deal-with-the-trash-c0afd3f09dc24f6c95f913087bbe2a5f">WARC, 2026</a>).</li>
+                <li><small>Potential behavior change</small>Some customers may have used a bin because of the offer. Others may have claimed a deal for disposal they would have done anyway.</li>
+                <li><small>Sustainability outcomes</small>Planet · Fewer littered items. People · Participation across different levels of bin and app access. Prosperity · Commercial gains after reward and delivery costs.</li>
+            </ol>
+            <p class="evaluation-next"><a href="#planet">5.2 · Environmental outcomes</a></p>
             </div>
         </section>
         <section id="impacts" aria-label="Campaign impacts">
             <div class="receipt-planet">
             <article id="planet" class="impact">
                 <p class="eyebrow">5.2 · Green marketing</p>
-                <h3>Did the deal prevent litter?</h3>
+                <h3>Environmental Outcomes · Planet</h3>
                 <div class="impact-grid">
-                    <div><strong class="stat">Over 3 tonnes</strong>
+                    <div><strong class="stat">3 tonnes</strong>
                         <p class="stat-label">Trash reported binned.</p>
                         <p class="lens-finding">A disposal changes the street only when the wrapper would otherwise have
                             been left behind.</p>
@@ -1300,12 +1354,13 @@
                         <figcaption class="figure-credit">Scenario comparison · campaign case film stills</figcaption>
                     </figure>
                 </div>
+            <p class="evaluation-next"><a href="#people">5.3 · Societal outcomes</a></p>
             </article>
             </div>
             <div class="receipt-outcomes shell">
             <article id="people" class="impact">
                 <p class="eyebrow">5.3 · Social marketing</p>
-                <h3>Who gets counted?</h3>
+                <h3>Societal Outcomes · People</h3>
                 <div class="impact-grid">
                     <div><strong class="stat">200,000+</strong>
                         <p class="stat-label">Deals claimed, according to the award entry.</p>
@@ -1343,10 +1398,11 @@
                         <figcaption class="figure-credit">App verification · campaign case film still</figcaption>
                     </figure>
                 </div>
+            <p class="evaluation-next"><a href="#prosperity">5.4 · Economic outcomes</a></p>
             </article>
             <article id="prosperity" class="impact">
                 <p class="eyebrow">5.4 · Critical marketing</p>
-                <h3>What happened at the next meal?</h3>
+                <h3>Economic Outcomes · Prosperity</h3>
                 <div class="impact-grid">
                     <div><strong class="stat">€2 million</strong>
                         <p class="stat-label">Reported short-term sales uplift.</p>
@@ -1382,13 +1438,14 @@
                         <figcaption class="figure-credit">Original campaign artwork and case film stills</figcaption>
                     </figure>
                 </div>
+            <p class="evaluation-next"><a href="#sdgs">5.5 · Integrated evaluation</a></p>
             </article>
             </div>
         </section>
         <section id="sdgs" class="section dark">
             <div class="shell">
                 <p class="eyebrow">5.5 · Integrated sustainability evaluation</p>
-                <h2>What counts as progress?</h2>
+                <h2>Integrated Sustainability Evaluation</h2>
                 <div class="matrix" tabindex="0" role="region" aria-label="Integrated sustainability evaluation">
                     <table>
                         <thead>
@@ -1446,7 +1503,7 @@
                     </details>
                 </div>
             </div>
-        <div class="shell receipt-personal">
+        <div id="personal-view" class="shell receipt-personal" tabindex="-1">
             <p class="eyebrow">Personal view · Funding decision</p>
             <h2>Where would I put the next euro?</h2>
             <p class="quote">I would renew the offer if litter fell on streets where disposal was difficult and
@@ -1488,6 +1545,7 @@
                     <li>European Parliament and Council of the European Union. (2008). <a
                             href="https://eur-lex.europa.eu/eli/dir/2008/98/oj/eng">Directive 2008/98/EC on waste,
                             Article 4.</a></li>
+                    <li>WARC. (2026). <a href="https://www.warc.com/en/article/mcdonalds-deal-with-the-trash-c0afd3f09dc24f6c95f913087bbe2a5f"><em>McDonald’s: Deal with the Trash</em></a>.</li>
                 </ul>
             </details>
         </div>
@@ -1592,8 +1650,7 @@
             <h2>Where should the next euro go?</h2>
         </div><a class="turn" href="./06.html">Make the funding decision</a>
     </div>
-    <script
-        type="module">import { mountAutoSiteWidget } from "/_sites/dispatch-assets/sites-widget.js"; mountAutoSiteWidget({ "kind": "auto", "toolbarOrigin": null, "viewerRemixEnabled": false, "invitationBanner": true, "mobileEnabled": false, "environment": "production", "chatgptOrigin": "https://chatgpt.com", "locale": "en-US", "accountId": "personal", "projectId": "appgprj_6b17ceb3a90c8191b82429fe86000f63", "projectTitle": "The Last Bite · Deal with the Trash" });</script>
-</body>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a674ec921e46f8e4',t:'MTc5NjgyODg5NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a674ec921e46f8e4',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 
 </html>

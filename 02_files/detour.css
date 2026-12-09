@@ -933,3 +933,22 @@ blockquote {
 #campaign-shift:hover {
     color: #741220
 }
+
+.segment-profiles article h4 {
+  margin: 1rem 0 0;
+  font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+  color: #842323;
+}
+.segment-profiles dl {
+  display: grid;
+  gap: .75rem;
+  margin: 1rem 0;
+}
+.segment-profiles dl div + div {
+  border-top: 1px solid #e6d5ad;
+  padding-top: .75rem;
+}
+.segment-profiles dt { font-size: .875rem; font-weight: 800; }
+.segment-profiles dd { margin: .2rem 0 0; }
+.segment-profiles mark, .positioning-copy mark { background: #ffe39a; color: inherit; }
+aside p.positioning-copy { font-weight: 400; }
